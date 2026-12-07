@@ -163,6 +163,16 @@ for _, sec in ipairs({ "BREAKING", "DISCOVERY", "THE OYSTER", "THE GAVEL", "THE 
     check("front page row for " .. sec, t[sec] ~= nil)
 end
 check("no 'get today's edition' link when it's today's", t["GET TODAY'S EDITION"] == nil)
+check("source and date shown under headlines", on_screen("Sample edition, not real news \u{00B7} 6 Dec"))
+check("caption under Starword", on_screen("Five letters, six tries."))
+local bold_kickers = 0
+local function find_bold(node, depth)
+    if type(node) ~= "table" or (depth or 0) > 40 then return end
+    if node.bold and node.text == "THE PLANNER" then bold_kickers = bold_kickers + 1 end
+    for _, c in ipairs(node) do find_bold(c, (depth or 0) + 1) end
+end
+find_bold(screen)
+check("section names are bold", bold_kickers == 1)
 
 -- Read The Oyster (long): turn pages by tapping and by swiping.
 t["THE OYSTER"]()

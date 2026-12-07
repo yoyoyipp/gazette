@@ -117,19 +117,19 @@ local PAPER = Blitbuffer.COLOR_WHITE
 
 local function S(n) return Screen:scaleBySize(n) end
 
-local function text(str, font, size, color)
+local function text(str, font, size, color, bold)
     if font == FONT.italic then
         -- Libre Caslon's italic curls "st" into one fancy letter; an invisible
         -- zero-width non-joiner between them keeps them as two normal letters.
         str = str:gsub("([sS])t", "%1\u{200C}t")
     end
-    return TextWidget:new{ text = str, face = face(font, size), fgcolor = color or INK }
+    return TextWidget:new{ text = str, face = face(font, size), fgcolor = color or INK, bold = bold or nil }
 end
 
 -- Small uppercase typewriter label, like a newspaper kicker. (No extra
 -- letter-spacing: in a monospace font every gap would be a full letter wide.)
-local function label(str, size, color, font)
-    return text(str:upper(), font or FONT.label, (size or 10) + 1, color or SOFT)
+local function label(str, size, color, font, bold)
+    return text(str:upper(), font or FONT.label, (size or 10) + 1, color or SOFT, bold)
 end
 
 local function rule(w, thick, color)
@@ -530,19 +530,19 @@ function GazetteScreen:frontPage()
         local right = VerticalGroup:new{ align = "left",
             capped_box(title, face(FONT.text, squeeze >= 3 and 13 or 15), right_w, squeeze >= 3 and 1 or 2, INK),
         }
-        if small and squeeze < 2 then
+        if small and squeeze < 3 then -- source/date lines are the last thing to go
             table.insert(right, vspace(2))
             table.insert(right, TextWidget:new{ text = small, face = face(FONT.text, 11), fgcolor = SOFT,
                 max_width = right_w })
         end
-        local left = VerticalGroup:new{ align = "left", label(kick, 8, SOFT) }
+        local left = VerticalGroup:new{ align = "left", label(kick, 8, INK, nil, true) }
         if sub then table.insert(left, label(sub, 7, FAINT)) end
         return VerticalGroup:new{ align = "left",
-            rule(cw, S(1), HAIR), vspace(squeeze >= 2 and 7 or 12),
+            rule(cw, S(1), HAIR), vspace(squeeze >= 1 and 8 or 12),
             Tap:new{ callback = cb, HorizontalGroup:new{ align = "top",
                 LeftContainer:new{ dimen = Geom:new{ w = left_w, h = left:getSize().h }, left },
                 right } },
-            vspace(squeeze >= 2 and 7 or 12),
+            vspace(squeeze >= 1 and 8 or 12),
         }
     end
 
