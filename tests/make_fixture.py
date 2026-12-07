@@ -5,6 +5,7 @@ import datetime, json, sys
 src, json_out, lua_out = sys.argv[1:4]
 ed = json.load(open(src, encoding="utf-8"))
 ed["date"] = datetime.date.today().isoformat()
+ed["number"] = 1  # the sample is No. 0, which the app never treats as a real paper
 json.dump(ed, open(json_out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 def lua(v):

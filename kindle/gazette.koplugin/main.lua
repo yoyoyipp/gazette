@@ -320,7 +320,8 @@ function GazetteScreen:catchUp()
 end
 
 function GazetteScreen:hasToday()
-    return self.edition ~= nil and self.edition.date == self.today
+    -- Edition No. 0 is the hand-written sample: never counts as today's real paper.
+    return self.edition ~= nil and self.edition.date == self.today and self.edition.number > 0
 end
 
 function GazetteScreen:fetchToday()
