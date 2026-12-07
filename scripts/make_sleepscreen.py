@@ -188,7 +188,7 @@ for gx in (110, 240, 470, 560, 690, 760, 905, 1000):
     d.rectangle([gx, GROUND + 14, gx + 7, GROUND + 19], fill=0x77)
 
 # The quote: small lines drifting down the page like falling leaves.
-italic = ImageFont.truetype(os.path.join(FONTS, "LibreCaslonText-Italic.ttf"), 27)
+quote_font = ImageFont.truetype(os.path.join(FONTS, "DMMono-Regular.ttf"), 22)  # the app's sans
 mono = ImageFont.truetype(os.path.join(FONTS, "DMMono-Regular.ttf"), 17)
 
 def drifting(text, f, x, y, angle, fill):
@@ -199,10 +199,9 @@ def drifting(text, f, x, y, angle, fill):
     layer = layer.rotate(angle, resample=Image.BICUBIC, expand=True)
     img.paste(Image.new("L", layer.size, fill), (x, y), layer)
 
-PLACES = [(110, 230, 4), (520, 400, -5), (170, 580, 3), (560, 760, -4)]  # x, y, tilt in degrees
+PLACES = [(110, 230, 0), (560, 400, 0), (170, 580, 0), (600, 760, 0)]  # x, y, tilt (flat)
 for line, (x, y, a) in zip(QUOTE, PLACES):
-    drifting(line.replace("st", "s\u200ct"), italic, x, y, a, MID)
-drifting(CREDIT, mono, 830, 850, -4, SOFT)
+    drifting(line, quote_font, x, y, a, MID)
 
 # A few pixel leaves falling with them.
 LEAF = """
