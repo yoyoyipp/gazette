@@ -36,6 +36,8 @@ paper/morning-writer.md    # the daily routine's instructions
 previews/                  # PNGs shown to Yoyo (moods, font options, font mix)
 ```
 
+`scripts/make_sleepscreen.py` draws the KOReader sleep screen (`sleepscreen/mote-asleep.png`, copied to `koreader/screensaver/` on the Kindle). Yoyo's choices: small Mote asleep, pixel garden (original sprites, not the stock reference she showed), stars, the Wordsworth stanza in flat DM Mono lines, no titles, no credit.
+
 Rules files have no screen code, so they're testable on the Mac. Keep it that way.
 
 ## Testing
