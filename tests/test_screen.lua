@@ -159,7 +159,7 @@ check("downloaded paper saved on the Kindle", io.open("data/gazette/edition.json
 check("today's paper loaded", screen.edition and screen.edition.date == os.date("%Y-%m-%d"))
 check("masthead and date on the front", on_screen("Mote's Gazette") and on_screen(os.date("%Y")))
 t = taps(screen)
-for _, sec in ipairs({ "BREAKING", "DISCOVERY", "THE OYSTER", "THE GAVEL", "THE PLANNER", "GOOD NEWS", "LA PAROLA", "PUZZLE" }) do
+for _, sec in ipairs({ "BREAKING", "DISCOVERY", "THE OYSTER", "THE GAVEL", "THE PLANNER", "GOOD NEWS", "PUZZLE" }) do
     check("front page row for " .. sec, t[sec] ~= nil)
 end
 check("no 'get today's edition' link when it's today's", t["GET TODAY'S EDITION"] == nil)
@@ -198,7 +198,8 @@ for i = 1, #screen.edition.stories do
 end
 taps(screen)["FRONT PAGE"]()
 
-taps(screen)["LA PAROLA"]()
+check("La Parola sits beside Mote", t["SEE THE WORD"] ~= nil and t["LA PAROLA \u{00B7} ITALIAN"] ~= nil and on_screen("sfumatura"))
+taps(screen)["SEE THE WORD"]()
 check("La Parola page shows the word", screen.page == "parola" and on_screen("sfumatura") and on_screen("ITALIAN WORD OF THE DAY"))
 taps(screen)["FRONT PAGE"]()
 check("back to the front", screen.page == "front")

@@ -454,30 +454,49 @@ function GazetteScreen:frontPage()
         vspace(12),
     }
 
-    -- Mote's corner: tiny portrait, today's diary line, and a link to the nest.
+    -- Top strip: Mote's corner on the left, La Parola on the right.
     local px = math.max(2, math.floor(S(4)))
     local mini = PixelArt:new{ rows = Creature.sprite(mood), px = px }
-    local strip_w = cw - mini:getSize().w - S(18)
+    local gap = S(18)
+    local parola = ed and ed.parola
+    local rest = cw - mini:getSize().w - gap
+    local notes_w = parola and math.floor(rest * 0.56) or rest
     local note = state.notes and state.notes[1]
-    local kicker = OverlapGroup:new{
-        dimen = Geom:new{ w = strip_w, h = self:link("Visit the nest", nil, 9):getSize().h },
-        label("Field notes \u{00B7} day " .. Nest.age_days(state, self.today), 9, SOFT),
+    local notes = VerticalGroup:new{ align = "left",
+        label("Field notes \u{00B7} day " .. Nest.age_days(state, self.today), 9, SOFT), vspace(4),
+        capped_box(note and note.text or (name .. " is settling in."),
+            face(FONT.text, 13), notes_w, 3, INK),
+        vspace(6),
+        label(Nest.mood_label(mood) .. " \u{00B7} " .. Nest.hunger_label(state)
+            .. " \u{00B7} " .. state.stars .. (state.stars == 1 and " star" or " stars"), 8, SOFT),
+        vspace(10),
+        self:link("Visit the nest", function() self:goTo("nest") end, 9),
     }
-    local visit = self:link("Visit the nest", function() self:goTo("nest") end, 9)
-    visit.overlap_align = "right"
-    table.insert(kicker, visit)
-    table.insert(page, HorizontalGroup:new{ align = "top",
-        mini, HorizontalSpan:new{ width = S(18) },
-        VerticalGroup:new{ align = "left",
-            kicker, vspace(4),
-            capped_box(note and note.text or (name .. " is settling in."),
-                face(FONT.text, 13), strip_w, 2, INK),
-            vspace(4),
-            label(Nest.mood_label(mood) .. " \u{00B7} " .. Nest.hunger_label(state)
-                .. " \u{00B7} " .. state.stars .. (state.stars == 1 and " star" or " stars"), 8, SOFT),
-        },
-    })
-    table.insert(page, vspace(14))
+    local strip = HorizontalGroup:new{ align = "top",
+        Tap:new{ callback = function() self:goTo("nest") end, mini },
+        HorizontalSpan:new{ width = gap },
+        notes,
+    }
+    if parola then
+        local parola_w = rest - notes_w - 2 * gap - S(1)
+        local word = parola.word
+        local col = VerticalGroup:new{ align = "left",
+            label("La Parola \u{00B7} Italian", 9, SOFT), vspace(2),
+            TextWidget:new{ text = word, face = face(FONT.title, squeeze >= 2 and 26 or 30), fgcolor = INK,
+                max_width = parola_w },
+            vspace(2),
+            capped_box(parola.meaning, face(FONT.text, 11), parola_w, 3, MID),
+            vspace(10),
+            self:link("See the word", function() self:goTo("parola") end, 9),
+        }
+        local h = math.max(mini:getSize().h, notes:getSize().h, col:getSize().h)
+        table.insert(strip, HorizontalSpan:new{ width = gap })
+        table.insert(strip, rule(S(1), h, HAIR))
+        table.insert(strip, HorizontalSpan:new{ width = gap })
+        table.insert(strip, Tap:new{ callback = function() self:goTo("parola") end, col })
+    end
+    table.insert(page, strip)
+    table.insert(page, vspace(squeeze >= 2 and 14 or 22))
 
     -- Today's edition.
     local mins = ed and ed.total_minutes or 0
@@ -519,11 +538,11 @@ function GazetteScreen:frontPage()
         local left = VerticalGroup:new{ align = "left", label(kick, 8, SOFT) }
         if sub then table.insert(left, label(sub, 7, FAINT)) end
         return VerticalGroup:new{ align = "left",
-            rule(cw, S(1), HAIR), vspace(squeeze >= 2 and 6 or 9),
+            rule(cw, S(1), HAIR), vspace(squeeze >= 2 and 7 or 12),
             Tap:new{ callback = cb, HorizontalGroup:new{ align = "top",
                 LeftContainer:new{ dimen = Geom:new{ w = left_w, h = left:getSize().h }, left },
                 right } },
-            vspace(squeeze >= 2 and 6 or 9),
+            vspace(squeeze >= 2 and 7 or 12),
         }
     end
 
@@ -531,10 +550,6 @@ function GazetteScreen:frontPage()
         local src = s.source and (s.source .. (s.published and (" \u{00B7} " .. Edition.short_date(s.published)) or "")) or nil
         table.insert(page, row(Edition.section_name(s.section), s.minutes .. " min", s.headline, src,
             function() self:openStory(i) end))
-    end
-    if ed and ed.parola then
-        table.insert(page, row("La Parola", "Italian", ed.parola.word, ed.parola.meaning,
-            function() self:goTo("parola") end))
     end
     local game = state.game
     local status = game.won and "Solved. A star is in the jar."
