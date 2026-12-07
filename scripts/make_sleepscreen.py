@@ -156,12 +156,11 @@ def star(cx, cy, s):
     for dx, dy in ((0, 0), (-1, 0), (1, 0), (0, -1), (0, 1)):
         d.rectangle([cx + dx * s, cy + dy * s, cx + dx * s + s - 1, cy + dy * s + s - 1], fill=INK)
 
-GROUND = 1110
+GROUND = 1390
 
-# Stars, scattered across the sky above and beside Mote.
-for cx, cy, s_ in ((200, 330, 10), (430, 270, 6), (640, 400, 8), (880, 300, 10), (1060, 450, 6),
-                   (300, 560, 6), (990, 640, 8), (150, 760, 6), (510, 640, 5), (760, 540, 6),
-                   (380, 820, 5), (860, 800, 5)):
+# Stars, tucked between the falling lines.
+for cx, cy, s_ in ((1080, 190, 9), (110, 330, 6), (1060, 560, 6), (90, 640, 8), (1100, 760, 6),
+                   (430, 860, 5), (820, 930, 8), (250, 1000, 6), (1010, 1080, 5), (560, 140, 5)):
     star(cx, cy, s_)
 
 # Mote in the middle, smaller than in the app.
@@ -188,18 +187,33 @@ for rows, px in right:
 for gx in (110, 240, 470, 560, 690, 760, 905, 1000):
     d.rectangle([gx, GROUND + 14, gx + 7, GROUND + 19], fill=0x77)
 
-# The quote.
-italic = ImageFont.truetype(os.path.join(FONTS, "LibreCaslonText-Italic.ttf"), 38)
-mono = ImageFont.truetype(os.path.join(FONTS, "DMMono-Regular.ttf"), 22)
-y = 1250
-for line in QUOTE:
-    line = line.replace("st", "s‌t")  # Libre Caslon italic would join "st" into one letter
-    w = d.textlength(line, font=italic)
-    d.text(((W - w) / 2, y), line, font=italic, fill=MID)
-    y += 58
-y += 22
-w = d.textlength(CREDIT, font=mono)
-d.text(((W - w) / 2, y), CREDIT, font=mono, fill=SOFT)
+# The quote: small lines drifting down the page like falling leaves.
+italic = ImageFont.truetype(os.path.join(FONTS, "LibreCaslonText-Italic.ttf"), 27)
+mono = ImageFont.truetype(os.path.join(FONTS, "DMMono-Regular.ttf"), 17)
+
+def drifting(text, f, x, y, angle, fill):
+    box = d.textbbox((0, 0), text, font=f)
+    tw, th = box[2] - box[0] + 20, box[3] - box[1] + 20
+    layer = Image.new("L", (tw, th), 0)
+    ImageDraw.Draw(layer).text((10 - box[0], 10 - box[1]), text, font=f, fill=255)
+    layer = layer.rotate(angle, resample=Image.BICUBIC, expand=True)
+    img.paste(Image.new("L", layer.size, fill), (x, y), layer)
+
+PLACES = [(110, 230, 4), (520, 400, -5), (170, 580, 3), (560, 760, -4)]  # x, y, tilt in degrees
+for line, (x, y, a) in zip(QUOTE, PLACES):
+    drifting(line.replace("st", "s\u200ct"), italic, x, y, a, MID)
+drifting(CREDIT, mono, 830, 850, -4, SOFT)
+
+# A few pixel leaves falling with them.
+LEAF = """
+..##
+.###
+###.
+#...
+""".split()
+for x, y, flip in ((780, 180, False), (930, 360, True), (120, 470, True), (1000, 640, False), (420, 720, False), (700, 1040, True)):
+    rows = [r[::-1] for r in LEAF] if flip else LEAF
+    sprite(rows, x, y, 7, {"#": 0x77})
 
 out = os.path.join(ROOT, "sleepscreen", "mote-asleep.png")
 img.save(out, optimize=True)
