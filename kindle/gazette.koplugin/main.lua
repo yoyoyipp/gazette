@@ -11,6 +11,7 @@ This file only draws.
 local Blitbuffer = require("ffi/blitbuffer")
 local CenterContainer = require("ui/widget/container/centercontainer")
 local DataStorage = require("datastorage")
+local Dispatcher = require("dispatcher")
 local Device = require("device")
 local Font = require("ui/font")
 local FrameContainer = require("ui/widget/container/framecontainer")
@@ -297,6 +298,8 @@ function GazetteScreen:init()
     self.ges_events = {
         HoldClose = { GestureRange:new{ ges = "hold", range = function() return self.dimen end } },
         SwipePage = { GestureRange:new{ ges = "swipe", range = function() return self.dimen end } },
+        -- Taps that no link or button took: on a story, left third = back, right third = forward.
+        TapZone = { GestureRange:new{ ges = "tap", range = function() return self.dimen end } },
     }
     self.state = load_state()
     self.message = nil
@@ -687,6 +690,14 @@ function GazetteScreen:turnPage(dir)
     self:redraw("ui")
 end
 
+function GazetteScreen:onTapZone(_, ges)
+    if self.page ~= "story" or not (ges and ges.pos) then return false end
+    local w = self.dimen.w
+    if ges.pos.x < w * 0.3 then self:turnPage(-1) return true end
+    if ges.pos.x > w * 0.7 then self:turnPage(1) return true end
+    return false
+end
+
 function GazetteScreen:onSwipePage(_, ges)
     if self.page ~= "story" or not ges then return false end
     if ges.direction == "west" then self:turnPage(1) return true end
@@ -974,14 +985,27 @@ local Gazette = WidgetContainer:extend{
 }
 
 function Gazette:init()
+    self:onDispatcherRegisterActions()
     self.ui.menu:registerToMainMenu(self)
+end
+
+-- Makes "Gazette" an action you can put on a gesture (e.g. a corner tap) in
+-- KOReader's Settings -> Taps and gestures -> Gesture manager.
+function Gazette:onDispatcherRegisterActions()
+    Dispatcher:registerAction("gazette_open", { category = "none", event = "ShowGazette",
+        title = _("Open Gazette"), general = true })
+end
+
+function Gazette:onShowGazette()
+    UIManager:show(GazetteScreen:new{})
+    return true
 end
 
 function Gazette:addToMainMenu(menu_items)
     menu_items.gazette = {
         text = _("Gazette"),
         sorting_hint = "tools",
-        callback = function() UIManager:show(GazetteScreen:new{}) end,
+        callback = function() self:onShowGazette() end,
     }
 end
 

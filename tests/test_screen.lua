@@ -87,6 +87,8 @@ package.preload["ui/uimanager"] = function() return {
     setDirty = function() end, nextTick = function(_, f) f() end, forceRePaint = function() end,
     scheduleIn = function() end } end
 
+local actions = {}
+package.preload["dispatcher"] = function() return { registerAction = function(_, name, v) actions[name] = v end } end
 local Gazette = require("main")
 local Puzzle = require("puzzle")
 
@@ -118,6 +120,9 @@ end
 local items = {}
 Gazette:new{ ui = { menu = { registerToMainMenu = function() end } } }:addToMainMenu(items)
 check("menu entry is called Gazette", items.gazette and items.gazette.text == "Gazette")
+local plugin = Gazette:new{ ui = { menu = { registerToMainMenu = function() end } } }
+check("'Open Gazette' is offered as a gesture action", actions.gazette_open and actions.gazette_open.event == "ShowGazette" and actions.gazette_open.general)
+check("plugin answers the gesture's event", type(plugin.onShowGazette) == "function")
 
 -- No edition on the Kindle yet: front page still opens and says so.
 os.remove("data/gazette/edition.json")
@@ -183,6 +188,11 @@ taps(screen)["NEXT PAGE"]()
 check("Next page turns", screen.story_page == 2)
 screen:onSwipePage(nil, { direction = "east" })
 check("swipe right goes back", screen.story_page == 1)
+screen:onTapZone(nil, { pos = { x = 1100, y = 800 } })
+check("tapping the right side turns forward", screen.story_page == 2)
+screen:onTapZone(nil, { pos = { x = 100, y = 800 } })
+check("tapping the left side turns back", screen.story_page == 1)
+check("tapping the middle does nothing", screen:onTapZone(nil, { pos = { x = 618, y = 800 } }) == false and screen.story_page == 1)
 screen:onSwipePage(nil, { direction = "west" })
 check("swipe left goes forward", screen.story_page == 2)
 for _ = 1, 20 do
@@ -195,6 +205,7 @@ taps(screen)["NEXT STORY"]()
 check("next story is The Gavel", screen.edition.stories[screen.story_index].section == "gavel" and screen.story_page == 1)
 screen:onSwipePage(nil, { direction = "east" })
 check("swiping back from a first page returns to the front", screen.page == "front")
+check("side taps do nothing on the front page", screen:onTapZone(nil, { pos = { x = 1100, y = 800 } }) == false and screen.page == "front")
 
 -- Every story opens without crashing, and every page fits the text in.
 for i = 1, #screen.edition.stories do

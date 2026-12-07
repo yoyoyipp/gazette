@@ -63,5 +63,6 @@ Then `diff -rq` to confirm. Yoyo ejects and restarts KOReader (⋮ → Exit → 
 - Don't letter-space mono labels with thin spaces: every gap renders a full character wide.
 - **E-ink greys render much lighter than on a monitor.** The palette in `main.lua` leans dark on purpose. Don't lighten it.
 - **Never use the `"fast"` refresh.** It's black-and-white only and makes grey letters, borders and keys vanish. Use `"ui"`, and `"full"` when switching pages.
+- **Gestures:** story pages turn by swipe, by the Next/Previous page links, or by tapping the left/right third of the screen (`onTapZone`, which only fires for taps no link took). The plugin registers a Dispatcher action `gazette_open` ("Open Gazette") so Yoyo can put it on a gesture.
 - Mote's save is `koreader/settings/gazette.lua` (key `mote`), separate from the app, so updates never reset him.
 - `PixelArt` colours: `#` ink, `o` paper (inside the head), `g` grey, `.` transparent. Every sprite row must be exactly 20 characters (tests check this).
