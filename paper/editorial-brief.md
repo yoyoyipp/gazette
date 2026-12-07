@@ -13,6 +13,15 @@ What goes in each morning's edition. The daily writer follows this exactly.
 | **The Planner** | Housing and urban planning | **My main interest.** Alternate between current news and discursive pieces |
 | **Good News** | One positive story from somewhere in the world | |
 
+### What I follow (from my morning briefs, Dec 2026)
+
+Lean towards these when choosing between stories of similar weight:
+
+- **Places:** Hong Kong (including housing and building safety after the Tai Po / Wang Fuk Court fire), Italy (politics, economy, Meloni's government), the UK, the US.
+- **Threads:** US–China tech and security (chips, export controls, espionage), international law and courts (the ICC, sanctions), the Middle East and Ukraine–Russia as they affect diplomacy, women's rights.
+- **Taste:** argued, left-leaning analysis is welcome in The Oyster and The Planner (e.g. Jacobin), alongside academic and policy writing. Always say whose argument it is.
+- My separate morning brief email already covers the day's headlines, so the Gazette should go **deeper rather than wider**: fewer, longer, more explanatory pieces, not a second news digest.
+
 Plus, outside the news sections:
 
 - **La Parola** (Italian word of the day): intermediate level. The word, how to say it, its meaning, and an example sentence in Italian with the English underneath.

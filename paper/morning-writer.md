@@ -11,11 +11,13 @@ The instructions the cloud routine follows every morning. It runs in this reposi
    - **Some sites refuse AI fetching** ("unable to fetch", 403, paywall). That is the site's choice: don't get round it (no curl, no mirrors, no caches). Move on to another outlet covering the same story, or another story.
    - **Be persistent.** Try at least five different outlets for a section before leaving it out. Good places to start (all reputable; whether each one lets you fetch can change, so just try):
      - Discovery: EurekAlert!, ScienceDaily, phys.org, The Conversation, New Scientist, Smithsonian Magazine, Nature News, university newsrooms
-     - The Oyster: The Conversation, Chatham House, Foreign Policy, Lowy Institute's The Interpreter, Council on Foreign Relations, Carnegie Endowment, UN News, Devex
-     - The Gavel: SCOTUSblog, Courthouse News Service, Law Gazette, Legal Cheek, The Conversation, courts' own judgment pages (e.g. supremecourt.uk, curia.europa.eu, echr.coe.int)
-     - The Planner: The Conversation, Dezeen, Planning (planningresource.co.uk), Inside Housing, Shelterforce, Next City, Strong Towns, Centre for Cities, Housing Today
+     - The Oyster: Jacobin, The Conversation, PBS NewsHour, Al Jazeera, Chatham House, Foreign Policy, Lowy Institute's The Interpreter, Council on Foreign Relations, Carnegie Endowment, UN News, Devex
+     - The Gavel: SCOTUSblog, PBS NewsHour (ICC and international courts), Courthouse News Service, Law Gazette, Legal Cheek, The Conversation, courts' own judgment pages (e.g. supremecourt.uk, curia.europa.eu, echr.coe.int)
+     - The Planner: Jacobin, South China Morning Post and The Standard (Hong Kong housing), The Conversation, Dezeen, Planning (planningresource.co.uk), Inside Housing, Shelterforce, Next City, Strong Towns, Centre for Cities, Housing Today
      - Good News: Positive News, Reasons to be Cheerful, The Optimist Daily, Good Good Good, UN News
-     - Breaking: AP News, Reuters, NPR, Sky News, Euronews (only if something truly major happened)
+     - Breaking: AP News, Reuters, NPR, PBS NewsHour, Sky News, Euronews, Al Jazeera (only if something truly major happened)
+   - **Italy and Hong Kong** stories can go in any section they fit: Il Sole 24 Ore (English edition), ANSA English, South China Morning Post, The Standard.
+   - **Aggregators** (Ground News, Google News) are for finding stories only: always read and credit the original outlet.
    - **Breaking:** include only if something genuinely major happened in the last 24 hours that a well-informed person must know today. Most days: leave it out.
    - **The Planner** is the main section. Alternate: if yesterday's Planner was a news story, today's should be a discursive piece, and the other way round (check yesterday's edition).
    - **A short paper beats no paper.** If a section has nothing you could verify after a proper try, leave it out. Publish as long as there is a Planner story and at least two other stories. Only push nothing if even that isn't possible, and then say which outlets you tried and what went wrong.
