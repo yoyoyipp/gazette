@@ -7,8 +7,9 @@ Yoyo is not a developer: explain in plain English, and test before saying someth
 ## Status
 
 - **Built and working on the Kindle:** the KOReader app `gazette.koplugin` with **The Nest** (Mote) and **Puzzle** (Starword).
-- **Built, passing Mac tests, not yet seen on the Kindle (7 Dec 2026):** the **Front Page** (the app now opens on it: masthead, Mote strip, one row per story, La Parola, Puzzle), **story pages** (tap Next page / swipe left; split to fit the screen) and **La Parola**. It reads `koreader/gazette/edition.json` on the Kindle and downloads a new one over WiFi from `EDITION_URL` in `main.lua` (still `nil`: no repo yet).
-- **Not built yet:** the public GitHub repo and the cloud routine that writes each morning's paper (instructions ready in `paper/morning-writer.md`; ready by 8:00 London time).
+- **Built, passing Mac tests, not yet seen on the Kindle (7 Dec 2026):** the **Front Page** (the app now opens on it: masthead, Mote strip, one row per story, La Parola, Puzzle), **story pages** (tap Next page / swipe left; split to fit the screen) and **La Parola**. It reads `koreader/gazette/edition.json` on the Kindle and downloads a new one over WiFi from `EDITION_URL` in `main.lua` (raw GitHub URL of `edition.json` in this repo).
+- **Public repo:** https://github.com/yoyoyipp/gazette (whole project; Yoyo chose public so the Kindle needs no login). `edition.json` at the top is today's paper; `editions/` is the archive used to avoid repeats.
+- **Morning writer:** cloud scheduled task `gazette-morning-edition` (https://claude.ai/code/routines/trig_01T9LgccY4B4yVNi78Vyjw3g), daily at 06:30 UTC (06:30 GMT / 07:30 BST, so before 8:00 London all year), Sonnet, no connectors (it reads untrusted web pages; keep it that way). It follows `paper/morning-writer.md`, validates with `tests/check_edition.py`, and pushes straight to `main`. Change what it writes by editing those paper/ files and pushing, not the task.
 - Editorial rules and section names live in `paper/editorial-brief.md`. Sections: **Breaking, Discovery, The Oyster** (world affairs), **The Gavel** (law), **The Planner** (housing & urban planning, her main interest), **Good News**, plus **La Parola** (Italian word of the day, intermediate). Recent stories only, always with source and date, never repeated.
 
 ## Layout
