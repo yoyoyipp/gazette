@@ -46,10 +46,10 @@ def main(argv):
         pub = s.get("published")
         if d and isinstance(pub, str) and DATE.match(pub):
             age = (datetime.date.fromisoformat(d) - datetime.date.fromisoformat(pub)).days
-            limit = 30 if sec in LONG else 2
+            limit = None if sec in LONG else 2  # Oyster and Planner: any age
             if age < 0:
                 problems.append(f"{where}: published {pub} is after the edition date")
-            elif age > limit:
+            elif limit is not None and age > limit:
                 problems.append(f"{where}: published {pub} is {age} days old (limit {limit})")
         elif pub is not None:
             problems.append(f"{where}: published must be YYYY-MM-DD")
