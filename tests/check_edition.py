@@ -46,7 +46,7 @@ def main(argv):
         pub = s.get("published")
         if d and isinstance(pub, str) and DATE.match(pub):
             age = (datetime.date.fromisoformat(d) - datetime.date.fromisoformat(pub)).days
-            limit = 7 if sec in LONG else 2
+            limit = 30 if sec in LONG else 2
             if age < 0:
                 problems.append(f"{where}: published {pub} is after the edition date")
             elif age > limit:

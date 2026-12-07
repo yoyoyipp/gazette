@@ -29,7 +29,7 @@ Plus, outside the news sections:
 
 ## Rules
 
-- **Recent only.** News is from the last 24–48 hours. Think pieces (The Oyster, The Planner) can be up to a week old.
+- **Recent only.** News is from the last 24–48 hours. Think pieces (The Oyster, The Planner) can be up to 30 days old, since long-form outlets publish slowly.
 - Every story shows its **source and date**.
 - **Never repeat** a story from a previous edition.
 - **Lengths are mixed.** News sections (Breaking, Discovery, The Gavel, Good News) run about 2–3 minutes (400–600 words). The Oyster and The Planner run about 5 minutes (900–1,100 words).
