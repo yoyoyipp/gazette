@@ -75,7 +75,7 @@ package.preload["ui/font"] = function() return { getFace = function(_, f)
     fonts_failed[f] = true
     return nil
 end } end
-package.preload["logger"] = function() return { warn = function() end } end
+package.preload["logger"] = function() return { warn = function() end, info = function() end } end
 package.preload["gettext"] = function() return function(s) return s end end
 local store = {}
 package.preload["luasettings"] = function() return { open = function() return {

@@ -356,9 +356,11 @@ function GazetteScreen:build()
 
     -- Some pages shrink themselves (fewer notes, shorter rows) if they don't fit.
     local top, footer, gap
-    for squeeze = 0, 3 do
+    -- Front page order of sacrifice: row padding (1), masthead size (2),
+    -- headlines to one line (3), and only then source/date captions (4).
+    for squeeze = 0, 4 do
         self.squeeze = squeeze
-        self.max_notes = 3 - squeeze
+        self.max_notes = math.max(1, 3 - squeeze)
         if self.page == "front" then top = self:frontPage()
         elseif self.page == "story" then top = self:storyPage()
         elseif self.page == "parola" then top = self:parolaPage()
@@ -366,6 +368,8 @@ function GazetteScreen:build()
         else top = self:nestPage() end
         footer = self:pageFooter()
         gap = self.body_h - top:getSize().h - footer:getSize().h
+        logger.info("gazette layout", self.page, "squeeze", squeeze, "content", top:getSize().h,
+            "footer", footer:getSize().h, "room", self.body_h, "gap", gap)
         if gap >= 0 or self.page == "puzzle" or self.page == "story" then break end
     end
 
@@ -517,10 +521,19 @@ function GazetteScreen:frontPage()
             or "No edition on this Kindle yet."
         table.insert(page, rule(cw, S(1), HAIR))
         table.insert(page, vspace(8))
-        table.insert(page, TextBoxWidget:new{ text = why:gsub("([sS])t", "%1\u{200C}t"),
-            face = face(FONT.italic, 13), width = cw, fgcolor = MID })
-        table.insert(page, vspace(6))
-        table.insert(page, self:link("Get today's edition", function() self:getToday() end, 9))
+        local get = self:link("Get today's edition", function() self:getToday() end, 9)
+        local why_w = text(why, FONT.italic, 13, MID)
+        if why_w:getSize().w + get:getSize().w + S(16) <= cw then
+            -- one line: notice on the left, link on the right
+            get.overlap_align = "right"
+            table.insert(page, OverlapGroup:new{
+                dimen = Geom:new{ w = cw, h = math.max(why_w:getSize().h, get:getSize().h) }, why_w, get })
+        else
+            table.insert(page, TextBoxWidget:new{ text = why:gsub("([sS])t", "%1\u{200C}t"),
+                face = face(FONT.italic, 13), width = cw, fgcolor = MID })
+            table.insert(page, vspace(6))
+            table.insert(page, get)
+        end
         table.insert(page, vspace(8))
     end
 
@@ -528,9 +541,9 @@ function GazetteScreen:frontPage()
     local right_w = cw - left_w
     local function row(kick, sub, title, small, cb)
         local right = VerticalGroup:new{ align = "left",
-            capped_box(title, face(FONT.text, squeeze >= 3 and 13 or 15), right_w, squeeze >= 3 and 1 or 2, INK),
+            capped_box(title, face(FONT.text, 15), right_w, squeeze >= 3 and 1 or 2, INK),
         }
-        if small and squeeze < 3 then -- source/date lines are the last thing to go
+        if small and squeeze < 4 then -- source/date lines are the last thing to go
             table.insert(right, vspace(2))
             table.insert(right, TextWidget:new{ text = small, face = face(FONT.text, 11), fgcolor = SOFT,
                 max_width = right_w })
