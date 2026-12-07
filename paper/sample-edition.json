@@ -1,0 +1,95 @@
+{
+  "number": 0,
+  "date": "2026-12-07",
+  "stories": [
+    {
+      "section": "breaking",
+      "headline": "Sample: the one story you'd need to know today goes here",
+      "dek": "On most days this section is empty. When something big happens, it sits at the top.",
+      "source": "Sample edition, not real news",
+      "published": "2026-12-07",
+      "body": [
+        "This is a sample edition, written by hand to check how the Gazette looks on the Kindle. None of these stories are real news.",
+        "A Breaking story is short: what happened, where, and the one or two facts that matter most. The writer only fills this section when something genuinely major has happened in the last day."
+      ]
+    },
+    {
+      "section": "discovery",
+      "headline": "Sample: how a discovery story reads, from first find to why it matters",
+      "dek": "Food, archaeology and big science and tech, explained without needing the paper itself.",
+      "source": "Sample edition, not real news",
+      "published": "2026-12-06",
+      "body": [
+        "A Discovery story opens with the finding in a single plain sentence, then explains how researchers got there and what it changes.",
+        "## What they found",
+        "The middle paragraphs walk through the method without jargon: what was measured, what was compared, and what surprised the team.",
+        "## Why it matters",
+        "The last part says what happens next and what remains uncertain, so the story never claims more than the research does."
+      ]
+    },
+    {
+      "section": "oyster",
+      "headline": "Sample: a longer think piece on diplomacy and the world",
+      "dek": "The Oyster carries discursive pieces on international relations, diplomacy and women's rights.",
+      "source": "Sample edition, not real news",
+      "published": "2026-12-04",
+      "body": [
+        "Think pieces in The Oyster run longer than the news sections, around five minutes, and can be up to a week old. They are chosen for the quality of the argument rather than the freshness of the headline.",
+        "The writer summarises the piece's argument in its own words, keeps the author's main claim clear, and notes where the evidence is strong and where it is thinner.",
+        "## The argument",
+        "A good Oyster piece takes a position. The summary should make that position easy to follow: what the author thinks is happening, why it matters beyond the immediate news, and what they think should change.",
+        "## The other side",
+        "Where there is a serious counter-argument, the piece ends with it, briefly and fairly, so the reader finishes with something to think about rather than a verdict.",
+        "This paragraph is here mostly to make the sample long enough to run onto a second page, so the page-turning can be checked on the Kindle. Swipe left or tap Next page to continue, and swipe right or tap Previous page to go back."
+      ]
+    },
+    {
+      "section": "gavel",
+      "headline": "Sample: a court ruling, what was decided and why",
+      "dek": "The Gavel covers legal advancements and big cases.",
+      "source": "Sample edition, not real news",
+      "published": "2026-12-06",
+      "body": [
+        "A Gavel story says what the court or lawmakers decided, who brought the case, and the reasoning in a sentence or two.",
+        "It then explains who is affected and whether there is an appeal or a next stage, so it is clear whether this is the end of the matter."
+      ]
+    },
+    {
+      "section": "planner",
+      "headline": "Sample: the housing and cities story, your main section",
+      "dek": "The Planner alternates between current news and longer discursive pieces on housing and urban planning.",
+      "source": "Sample edition, not real news",
+      "published": "2026-12-05",
+      "body": [
+        "The Planner gets the most space in the paper. On news days it reports a current development: a housing policy, a planning decision, a new kind of development. On other days it carries a longer piece of argument about how cities are built and who they are built for.",
+        "## What's happening",
+        "The opening section sets out the facts: where, who, how many homes or how much money, and what changed this week.",
+        "## Why it matters",
+        "The second section connects the story to the bigger questions the section follows: affordability, density, transport, public space, and who gets a say in how a neighbourhood changes.",
+        "## What to watch",
+        "The piece ends with what happens next, so a story can be followed over several editions.",
+        "Like The Oyster, this sample runs long on purpose so the page-turning and the reading-time estimate can be checked on the Kindle. A real Planner story at full length would take around five minutes to read."
+      ]
+    },
+    {
+      "section": "goodnews",
+      "headline": "Sample: one good thing happening somewhere in the world",
+      "dek": "A short, genuinely positive story to end the news on.",
+      "source": "Sample edition, not real news",
+      "published": "2026-12-06",
+      "body": [
+        "Good News is short and specific: a real project, a real place, and a result that has already happened rather than a promise.",
+        "It closes the news part of the paper before La Parola and Starword."
+      ]
+    }
+  ],
+  "parola": {
+    "word": "sfumatura",
+    "pronunciation": "sfoo-ma-TOO-ra",
+    "part": "noun, feminine",
+    "meaning": "a nuance; a subtle shade of colour or meaning",
+    "example_it": "Ha colto ogni sfumatura del discorso.",
+    "example_en": "She caught every nuance of the speech.",
+    "note": "From sfumare, to fade or shade off, the same root as sfumato, Leonardo's soft, smoky blending."
+  }
+}
