@@ -280,10 +280,12 @@ local function download_edition()
     local data = table.concat(body)
     local ed, err = decode_edition(data)
     if not ed then return nil, "Today's edition looked broken (" .. tostring(err) .. ")." end
+    -- Third value says whether this differs from the copy already saved.
+    if data == read_file(edition_path()) then return ed, nil, false end
     lfs.mkdir(edition_dir())
     local fh = io.open(edition_path(), "wb")
     if fh then fh:write(data); fh:close() end
-    return ed
+    return ed, nil, true
 end
 
 ---------------------------------------------------------------- the screen
@@ -306,9 +308,23 @@ function GazetteScreen:init()
     self.edition = load_edition()
     self:catchUp()
     self:build()
-    -- If today's paper isn't here yet and WiFi is already on, fetch it straight away.
-    if not self:hasToday() and EDITION_URL and NetworkMgr:isOnline() then
-        UIManager:nextTick(function() self:fetchToday() end)
+    -- WiFi already on: fetch today's paper if it isn't here, or quietly check
+    -- for a newer copy of it if it is (the writer can be re-run on the same day).
+    if EDITION_URL and NetworkMgr:isOnline() then
+        if not self:hasToday() then
+            UIManager:nextTick(function() self:fetchToday() end)
+        else
+            UIManager:nextTick(function() self:checkForNewer() end)
+        end
+    end
+end
+
+-- No message, no fuss: only redraws if a different copy of today's paper is online.
+function GazetteScreen:checkForNewer()
+    local ed, _, changed = download_edition()
+    if ed and changed and ed.date == self.today then
+        self.edition, self.notice = ed, nil
+        self:redraw("full")
     end
 end
 

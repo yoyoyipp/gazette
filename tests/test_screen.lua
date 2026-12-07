@@ -285,6 +285,26 @@ check("feed button now shows Fed", taps(screen)["FED"] ~= nil)
 screen:onHoldClose()
 check("hold closes the screen", last_closed == screen)
 
+-- Today's paper already here, WiFi on: quietly checks for a newer copy of it.
+online = true
+local before_req = #requests
+local function saved() local f = io.open("data/gazette/edition.json", "rb"); local d = f:read("*a"); f:close(); return d end
+local same = saved()
+shown = {}
+items.gazette.callback()
+check("re-opening online checks for a newer copy", #requests == before_req + 1)
+check("no 'Fetching' message for the quiet check", #shown == 1)
+check("unchanged paper isn't rewritten", saved() == same)
+serve = same .. "\n" -- a re-run of the writer: same day, different file
+shown = {}
+items.gazette.callback()
+check("a newer copy of today's paper is saved", saved() == serve)
+check("and still no 'Fetching' message", #shown == 1)
+serve = nil -- offline/404 during the quiet check: keep what we have
+items.gazette.callback()
+check("a failed quiet check keeps the saved paper", saved() == same .. "\n" and not on_screen("isn't out yet"))
+online = false
+
 for f in pairs(fonts_failed) do check("font loads first time: " .. f, false) end
 check("no built-in stand-in fonts were needed",
     not fonts_asked["DroidSansMono.ttf"] and not fonts_asked["NotoSerif-Italic.ttf"] and not fonts_asked["NotoSerif-Regular.ttf"])
