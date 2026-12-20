@@ -1,0 +1,105 @@
+{
+  "number": 14,
+  "date": "2026-12-20",
+  "stories": [
+    {
+      "section": "discovery",
+      "headline": "An AI model reads a single face photo to estimate a patient’s risk of dying soon",
+      "dek": "Danish researchers say it beat the standard hospital warning score, but it is far from ready for use on patients.",
+      "source": "University of Copenhagen, via ScienceDaily",
+      "published": "2026-12-19",
+      "body": [
+        "Researchers at the University of Copenhagen have built an artificial intelligence model that estimates how likely an emergency department patient is to die soon, using one photograph of the patient’s face taken on arrival. The study, published in Nature Communications, reports that the model did better than the standard early warning score in the hospital where it was tested. The authors say plainly that it is not ready for clinical use.",
+        "## How it was built",
+        "The team trained the model on 27,660 photos of patients at Herlev Hospital in Denmark. The photos had been taken for a different reason, to reduce mix-ups in patient identification, not for research. The researchers then followed what happened to the patients through Danish national health registries. During follow-up, 14,127 patients died. The model gives risk estimates for death within one day, one week and one month.",
+        "## How it compared",
+        "The benchmark was the Early Warning Score, a rating from 1 to 7 that nurses and doctors build from breathing rate, heart rate, blood oxygen, blood pressure and level of consciousness. Senior author Morten Scheibye-Knudsen said the model was 34 per cent better at predicting early death than that score. Among patients whom staff had judged to be low risk, the researchers found a subgroup whose risk of death was more than 13 times higher. Lead author Indra Heckenbach said the model appears able to identify patients that current systems fail to detect.",
+        "## What it seems to see",
+        "The model mainly looks at the central part of the face, around the eyes, nose and mouth, and at skin tone and complexion. The researchers link its predictions to signs of heart disease, chronic lung disease, diabetes, chronic kidney disease, physical frailty and overall disease burden. No single visible sign drives it; it combines many subtle features. Exactly which physical characteristics matter is still unclear.",
+        "## Cautions",
+        "The data come from one hospital in one country, so it is not known whether the model would work elsewhere. It finds associations, not causes. The authors stress that it should complement the judgment of doctors and nurses, not replace it. Lead author Heckenbach, a former postdoctoral researcher at Copenhagen, has since founded a US company that develops clinical AI for health-risk evaluation, an interest the university’s release discloses. The authors also suggest the approach could offer a new way to study biological ageing, meaning how well the body is functioning rather than how many years old it is. Running such a model on an ordinary smartphone is, for now, only a theoretical possibility."
+      ]
+    },
+    {
+      "section": "oyster",
+      "headline": "A year of setbacks for women’s rights, and one argument about why",
+      "dek": "openDemocracy’s Sian Norris surveys 2026, from Britain’s abortion reform to aid cuts, war and a growing anti-gender movement.",
+      "source": "openDemocracy",
+      "published": "2026-12-14",
+      "byline": "Sian Norris",
+      "body": [
+        "Each December openDemocracy’s Sian Norris takes stock of the year for women’s rights. Her review, published on 14 December, is a bleak one, with one clear exception, and it ends with an argument about where the danger is coming from. This is her account, and it is worth reading as an argument rather than as a neutral ledger.",
+        "## The one clear gain",
+        "The gain is in Britain. Abortion was decriminalised in England and Wales this year, so that a woman who ends her own pregnancy no longer faces prison. The change came through an amendment to the Crime and Policing Act, which MPs backed overwhelmingly in 2025 and which received Royal Assent in late April 2026. Norris is careful to note what did not change: the medical framework stays the same, and terminations remain limited to before 24 weeks in defined circumstances. Even so, far-right and anti-abortion voices describe the law as allowing abortion “up to birth”, a claim the article treats as a distortion.",
+        "## Prosecutions and pill bans",
+        "In the United States, Norris reports, a woman named Melinda Spencer was charged with foetal homicide in Kentucky after taking abortion pills, and a midwife, Maria Margarita Rojas, became the first charged under Texas’s near-total ban. Nearly a thousand reproductive-rights bills were introduced across the country this year, many aimed at abortion pills and at redefining abortion.",
+        "In Poland, where restrictions tightened in late 2021, Norris says they have contributed to multiple deaths. Hopes of liberalisation after the change of government in 2023 faded in November, when the president vetoed even incremental reforms, including a repeal of provisions that criminalise people who help women get care.",
+        "## Aid cuts abroad",
+        "The dismantling of USAID, she writes, hit contraception and maternal health services as well as abortion-related funding. Surveys by the International Planned Parenthood Federation, as she cites them, show nearly 1,400 family planning clinics closed, affecting an estimated nine million people. Save the Children says progress against child marriage has slowed “to a crawl”, and the World Health Organization says 4.5 million girls remain at risk of female genital mutilation.",
+        "## War and its particular costs",
+        "The review then turns to conflict zones. In Afghanistan, girls are barred from secondary education and women from many jobs. Rules requiring a male chaperone have made it harder to reach healthcare, and the maternal mortality rate has risen to more than 600 deaths per 100,000 live births. In Gaza, she reports, more than 38,000 women and girls have been killed since 2023 and around 11,700 have been left with lifelong disabilities; one household in four is now headed by a woman, and 94 per cent of hospitals have been damaged or destroyed. In Ukraine, attacks on medical facilities and the stress of war have raised pregnancy complications, with emergency caesarean sections performed in shelters and under fire.",
+        "## Resistance",
+        "Not everything in the piece is retreat. In Chile, where the anti-abortion president José Kast took office in March, roughly half a million people marched in Santiago on International Women’s Day. Brazil elected a record number of women to Congress, and the far right was defeated there in October. Norris also reports that populist leaders in Latin America are building alliances with like-minded movements in the United States and Europe, which is part of her wider point.",
+        "## Violence at home",
+        "The British section is about violence rather than law. She notes that Russell Brand was jailed for ten years for rape and sexual assault, and that Joanne Young waived her anonymity to describe being drugged and raped by her ex-husband, who invited other men to rape her. Young’s message, quoted by Norris: “Silence is not an option if we are serious about preventing abuse.” The National Crime Agency, she adds, has reported that thousands of men belong to online networks linked to organised drug-facilitated sexual abuse.",
+        "## The argument",
+        "Norris’s closing claim is that what she calls anti-gender movements, which oppose abortion and LGBTQ+ rights together, are now being treated as a national security concern by British MPs and at this year’s Munich Security Conference. Her argument is that understanding their language, their funding and their organisation is the key to resisting them, and she points to openDemocracy’s ten years of reporting on the backlash.",
+        "It is a campaigning outlet’s view, and a reader may want to weigh it that way. But as a map of where women’s rights stood at the end of 2026, in law, in aid budgets and in war, it brings a lot of reporting together in one place, and it connects what looks like separate stories into one international pattern."
+      ]
+    },
+    {
+      "section": "gavel",
+      "headline": "Ohio’s top court upholds the state’s ban on gender-affirming care for minors",
+      "dek": "The 6-1 ruling says the state decides what counts as health care, and overturns an appeals court that had found the ban unconstitutional.",
+      "source": "Associated Press, via Local 12",
+      "published": "2026-12-19",
+      "body": [
+        "The Ohio Supreme Court ruled 6-1 on Saturday, 19 December, that the state may enforce House Bill 68, a law restricting gender-affirming care for minors and barring transgender girls and women from girls’ and women’s school and college sports. The Associated Press reported the decision. It overturns an appeals court that had struck down part of the law.",
+        "## What the law does",
+        "House Bill 68 bars doctors from prescribing hormone therapy or puberty blockers to patients under 18 for gender transitions, and it prohibits transition surgeries for minors. It also stops transgender girls and women from competing on girls’ and women’s teams in schools and colleges. The law has been in effect while the case was pending, because the state Supreme Court had already allowed it to take effect during the appeal.",
+        "## The case",
+        "Two transgender young people and their parents sued in 2024, represented by the American Civil Liberties Union. An Ohio appeals court had ruled in their favour on the care provisions, finding that the ban violated the state constitution’s guarantees of due process and of access to health care.",
+        "## The reasoning",
+        "Justice Pat DeWine wrote for the majority. According to the AP, the court said citizens may have a right to access health care, but that the state retains authority over what counts as health care in the first place. In the court’s view, for someone to claim a right to a particular treatment, that specific care or treatment must be legal to perform under state law. That reasoning matters beyond this case: it treats the legislature’s decision to make a treatment illegal as settling the question, rather than something a court can test against a constitutional right to care.",
+        "## Reaction and context",
+        "Freda Levenson of the ACLU of Ohio called the ruling devastating. Aaron Baer of the Center for Christian Virtue called it a major victory for common sense. The AP notes that at least 27 states have similar restrictions. The decision leaves the ban in place; the AP report describes no further proceedings in the Ohio courts.",
+        "One caveat on sourcing: this account rests on a single wire report published on the evening of the ruling, which did not name the case or set out the dissent. The full opinion will say more about how the majority and the lone dissenter reasoned."
+      ]
+    },
+    {
+      "section": "planner",
+      "headline": "What a two-mile road in unzoned Houston shows about building without a plan",
+      "dek": "A photographer walks Hugh Road and Rushcreek Drive, and finds a catalogue of mismatched uses, vanishing trees and flood basins.",
+      "source": "Places Journal",
+      "published": "2026-12-19",
+      "byline": "Sebastien Boncy",
+      "body": [
+        "Houston is the largest American city without zoning, and Sebastien Boncy, a Houston photographer and educator, thinks the result is easiest to understand at walking pace. In an essay for Places Journal, part of its series An Unfinished Atlas, he takes one road: Hugh Road, which becomes Rushcreek Drive partway along, running about two and a quarter miles from T.C. Jester Boulevard to the Gulf Freeway. Driving it takes five minutes. Boncy has driven it for fifteen years, and his wife Julie for more than thirty. This year he walked it with a camera.",
+        "## A catalogue of everything",
+        "What he finds is a list, and he compares it to the fictional Chinese encyclopedia in Borges. Along the road there are two gas stations, several apartment complexes, condos, two subdivisions, two churches, a pumping station, an extended-stay hotel, a water-rescue training facility and a skate park he describes as the second largest in the United States. There is a BMX park that is rarely open, an Islamic centre with a three-storey structure made of shipping containers, two large warehouses, and a gated concrete slab where a bank once stood.",
+        "None of this was arranged by a plan. Boncy argues that without zoning the city's shape is set by whim and capital: whoever owns a parcel and can pay to build on it decides what goes there, and the neighbours simply live with the result. The mixture of uses is not what troubles him. He is affectionate about the road's mess. What troubles him is the lack of any logic connecting the pieces.",
+        "## Trees, ditches and basins",
+        "The essay's emotional centre is the loss of trees. Before stop signs were installed, Boncy writes, the road was a green corridor. Julie's refrain as they drive it is simple: “This used to be all trees.” New construction, he says, feels like an open wound.",
+        "It also sets off a chain of consequences. Each new building needs drainage, so ditches and detention basins follow, and the green edge is pushed a little farther away. Hugh Road is a two-lane road lined with ditches; once it becomes Rushcreek Drive it gains two lanes and the ditches give way to basins. Boncy sums up the logic in a line: “Every erection demands a depression.” The pattern, as he describes it, is to clear land, build, and then dig to manage the water that the clearing and building make worse. He calls this unsustainable, and he notes the recurring flooding of the Gulf Coast, along with mould, wear, drains clogged with trash and flood-prone housing built again and again.",
+        "## A road that is feared, and a roadside marker",
+        "Boncy also writes about how the road is seen. A friend of Julie’s avoids it. To outsiders, he suggests, it reads as menacing, part of the overlap in the Houston imagination between neighbourhoods that are bucolic and neighbourhoods that are stigmatised. Walking it gives a different picture.",
+        "On foot he reaches a roadside marker for Miguel Zambrano, a high school student killed in a crash in March 2000 on his way to class. Tragedies like this, Boncy writes, prompt thinking about “a design for living over a design for moving.” The road was built for cars passing through, and he describes the built environment as, in effect, a wilderness, “sublimely indifferent to the average pedestrian.”",
+        "## People without ties",
+        "The people who live and work along the road are, he says, siloed. Residents of the apartments, the subdivisions, the warehouses and the churches share a stretch of asphalt but few social ties. He treats the road itself as the basic unit of Houston life: not the neighbourhood, not the district, but the strip along which strangers happen to be placed.",
+        "The ending is quietly bleak. New fencing has gone up near the warehouses, and it threatens to clear land even up to Miguel’s marker. At the road’s far end the Gulf Freeway rises like a wall. Boncy closes by asking who will gather, in a few years, around the memory of what this felt like.",
+        "## Why it belongs in a planning conversation",
+        "Most arguments about zoning are made in the abstract, with numbers on rents and permits. This one is made with a camera and a pair of shoes. It does not claim that zoning would have saved the road, and it does not offer a policy. What it offers is a measure of what an absence of planning looks like at human scale: a place that works well enough for a five-minute drive and badly for almost everything else, from flooding to friendship.",
+        "Readers who follow the housing debate will recognise the tension. Flexibility and speed are real virtues, and Houston is often held up as proof that building more is possible. Boncy’s walk is a reminder that what gets built, and what is lost to build it, are questions a city can answer deliberately or leave to chance. The essay was published in Places Journal in December 2026, with photographs from his 2026 Vectorville series."
+      ]
+    }
+  ],
+  "parola": {
+    "word": "rimpiangere",
+    "pronunciation": "rim-PYAN-je-re",
+    "part": "verb, transitive",
+    "meaning": "to miss with regret; to look back on something with longing",
+    "example_it": "Rimpiango le estati passate in campagna dai nonni.",
+    "example_en": "I miss the summers spent at my grandparents’ house in the country.",
+    "note": "Built from ri- plus piangere (to weep). It is stronger than sentire la mancanza di: it carries a tinge of regret that the thing is gone for good."
+  }
+}
