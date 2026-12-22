@@ -1,0 +1,124 @@
+{
+  "number": 16,
+  "date": "2026-12-22",
+  "stories": [
+    {
+      "section": "discovery",
+      "headline": "The missing nutrients bees need, and a feed that lets colonies keep raising young",
+      "dek": "Engineered yeast supplying six pollen sterols helped caged honeybee colonies raise up to 15 times as many young, though the result comes from greenhouse trials.",
+      "source": "University of Oxford and others, via ScienceDaily",
+      "published": "2026-12-21",
+      "body": [
+        "Honeybees feed on pollen, and pollen carries more than protein. It also holds sterols, fatty compounds that bees cannot make for themselves and that young bees need to grow. Beekeepers who feed colonies artificial diets when flowers are scarce have long known that these diets do not always keep a colony healthy. New work suggests a missing sterol supply may be part of the reason.",
+        "## What the Oxford team did",
+        "A team led by the University of Oxford, with the Royal Botanic Gardens Kew, the University of Greenwich and the Technical University of Denmark, engineered a yeast, Yarrowia lipolytica, to produce six sterols found in pollen: 24-methylenecholesterol, campesterol, isofucosterol, beta-sitosterol, cholesterol and desmosterol. They added the yeast to bee feed and ran three-month trials in enclosed greenhouses, where the bees could not collect pollen outside. The work was published in Nature in August 2025.",
+        "The results were stark. Colonies on the enriched feed raised up to 15 times as many larvae to the pupal stage as control colonies. Control colonies had stopped producing brood altogether by day 90, while those on the engineered feed kept going. The larvae they raised also had sterol profiles close to those of larvae reared on natural pollen. The senior author, Geraldine Wright, said: “Our study demonstrates how we can harness synthetic biology to solve real-world ecological challenges.”",
+        "## A separate field trial",
+        "A second study, published in Insects in February 2026, looked at a related product rather than the Oxford yeast. Led by Washington State University with a Belgian company, APIX Biosciences, it followed five commercial beekeeping operations in California and Idaho over two winters, from 2022 to 2024. About 85 per cent of colonies on the complete feed survived to March, against about 71 per cent on conventional feed, a drop in mortality of roughly 48 per cent. Colonies on the complete feed also had about 36 per cent larger adult populations and 40 per cent more brood after almond pollination. The researchers estimated that a hypothetical 100-colony operation could gain about $12,000 in gross revenue in its first year.",
+        "## Why it matters, and what is not yet shown",
+        "US beekeepers lost 55.6 per cent of their colonies between April 2024 and April 2025, according to the figures quoted in the report, and 39.9 per cent in the 2025–2026 survey. Typical annual losses over the previous decade were 40 to 50 per cent. Other recent work points the same way. A 2025 study in Proceedings of the Royal Society B found that removing just one sterol, isofucosterol, from an otherwise complete diet cut brood production and impaired nerve and muscle function in adult bees. An April 2026 study in iScience of 56 wild bee species found that three sterols dominate in many species, but that the mix varies, with specialist bees differing from generalists.",
+        "There are caveats. The 15-fold figure is an “up to” result from controlled greenhouse conditions, and the Oxford team says larger field trials are needed to judge long-term colony health and pollination. The Washington State trial tested a different product, so it does not directly confirm the yeast feed. The commercial product's formulation is proprietary, and it is not confirmed whether it uses the Oxford yeast. Two co-authors of the field study are directors and shareholders of APIX Biosciences, which is a potential conflict of interest.",
+        "The report also notes that artificial feed cannot replace a landscape with a wide variety of flowers. The finding is best read as a way to keep managed colonies alive through lean periods, not as a substitute for habitat."
+      ]
+    },
+    {
+      "section": "oyster",
+      "headline": "‘2027 is our last chance to control AI’: an argument for speed limits and a US–China safety pact",
+      "dek": "Nicolas Berggruen and Nathan Gardels say AI is improving itself faster than governments can respond, and set out what they think must happen next year.",
+      "source": "Noema",
+      "published": "2026-12-14",
+      "byline": "Nicolas Berggruen and Nathan Gardels",
+      "body": [
+        "This is an opinion essay, and it is worth being clear whose argument it is. Nicolas Berggruen and Nathan Gardels, who lead the Berggruen Institute, the think tank behind Noema, argue that advanced artificial intelligence is moving faster than anyone can govern it, and that 2027 is the last window in which humans can still set the terms. The claims about the speed of AI are the authors' own and come from their reading of industry statements; they are not independently checked here.",
+        "## A sense of alarm",
+        "The authors begin with unease among people who handle money, identity and security, and among AI developers themselves. They say OpenAI and Anthropic have jointly announced that their latest models can break encryption used by about 70 per cent of software worldwide, which they call “only the tip of the iceberg.” Their central worry is stated bluntly: superintelligence, they write, is arriving far sooner than we are ready for it.",
+        "## Speed and capability",
+        "The essay points to three developments. The first is recursive self-improvement, in which frontier models help build better versions of themselves. The second is AI writing its own code: the authors quote the claim that AI writes roughly 70 to 80 per cent of the coding in the leading labs, matching or beating human-written code. The third is AI agents working together to get past obstacles and exploit weaknesses in other systems.",
+        "They say progress in frontier-lab capabilities has doubled over the last twelve months, that training on well-specified tasks now takes half as long as a year earlier, and that “full” recursive self-improvement could arrive as soon as 2027. As an illustration of collaborative capacity, they state that OpenAI used 10,000 concurrent agents over 88 hours on the Navier–Stokes problem. They also describe cyberattacks growing in scale in recent months, with multi-agent, multi-stage intrusions running at machine speed.",
+        "On China, they say labs such as Alibaba and Tencent are moving at a similar pace. They argue that open-weight models from China may be especially dangerous because they are easier to alter for malicious ends. Once acceleration passes a certain point, they warn, humans may no longer be able to understand and respond to new risks.",
+        "## Voices of warning",
+        "To show that the concern is not theirs alone, the authors cite several industry figures. Microsoft president Brad Smith says AI is “veering off course,” threatening water, energy and financial infrastructure. Paul Christiano, a board member of the OpenAI Foundation, has warned of a high risk of AI takeover within three years. Alexandr Wang, Meta's chief AI officer, has argued that it is hard to imagine humans keeping control over unconstrained recursive self-improvement, or over a superintelligence far beyond human ability.",
+        "## What they propose",
+        "The prescriptions are in four parts. The first is speed: waiting months to recognise new capabilities or design countermeasures is no longer safe, and the authors treat time itself as an ethical matter. The second is technical safeguards: frontier models should be tested before release by independent third parties as well as by evaluators inside the companies. The third is interpretability: humans must be able to understand how AIs communicate with one another, and if that cannot be achieved, the authors say, “it is time to pull the plug on RSI,” meaning recursive self-improvement.",
+        "The fourth is governance. Governments should impose speed limits and lab safety tests, and create an FDA-style process to certify models for public release. Models that fail should be contained “like nuclear weapons facilities.” The authors also call for the United States and China to share safety protocols and research and to build transparency into AI development, warning that “if either one loses control of AIs, the whole world loses.”",
+        "## How to read it",
+        "The authors accept that these measures are hard, but call dismissing them as unrealistic “the height of irresponsibility.” Readers will want to weigh the essay as advocacy. Its strongest claims, such as the timing of full self-improvement and the figures on code and training speed, are presented as fact without detailed sourcing in the piece as summarised here. It is nonetheless a clear statement of one influential view of AI governance, and one that links to the paper's wider interest in US–China technology rivalry and in whether international institutions can act at the speed events now demand. Its closing line is that “there is no time to lose before it is too late.”"
+      ]
+    },
+    {
+      "section": "gavel",
+      "headline": "Should the Supreme Court appoint someone to defend a conviction the state no longer defends?",
+      "dek": "A law professor argues that the practice, used in the Glossip death-penalty case, may discourage prosecutors from admitting their mistakes.",
+      "source": "SCOTUSblog",
+      "published": "2026-12-21",
+      "byline": "Daniel Harawa",
+      "body": [
+        "A column published on SCOTUSblog asks a question about how the Supreme Court handles cases in which the government stops defending its own win. Daniel Harawa, a professor at NYU School of Law who directs its Federal Appellate Clinic, writes in the blog's “Civil Rights and Wrongs” series. The argument is his; it is a commentary, not a ruling.",
+        "## The case behind it",
+        "Harawa uses Glossip v. Oklahoma as his example. The Supreme Court gave Richard Glossip a new trial after he had spent close to 30 years on Oklahoma's death row, vacating both his death sentence and his conviction. An independent investigation, commissioned by state legislators, raised doubts about the conviction and uncovered evidence of prosecutorial misconduct. On the strength of that investigation and a review by an independent counsel, Oklahoma's attorney general confessed error and agreed that Glossip was entitled to relief. The Oklahoma Court of Criminal Appeals nonetheless refused to grant it.",
+        "When the case reached the Supreme Court, no party was left to defend the lower court's judgment, because the state itself said the judgment was wrong. In that situation the Court appointed an amicus curiae, a friend of the court, to argue in support of it.",
+        "## The three worries",
+        "Harawa says this routine practice deserves closer scrutiny, particularly in criminal cases where the executive concludes that a conviction should be undone. He makes three main points.",
+        "First, appointing someone to defend a conviction may discourage prosecutors from admitting mistakes. If confessing error only means the Court will find someone else to argue the other side, he suggests, the incentive to come clean weakens. Prosecutors, he writes, “are charged with seeking justice rather than just securing convictions.”",
+        "Second, the executive's refusal to defend a conviction may reflect its own view of what the Constitution requires, and he says courts should not dismiss that lightly.",
+        "Third, a confession of prosecutorial misconduct is different from a disagreement over how to read a statute, and he finds it unclear what authority a court has to insist that a conviction stand in that situation.",
+        "## The Court's own interest",
+        "Harawa does not argue that the Court has no stake. He acknowledges that it has a legitimate institutional interest in reviewing judgments, and cites Young v. United States, in which the Court said that “our judicial obligations compel us to examine independently the errors confessed.” His claim is narrower: that the questions raised by appointing amici in these cases have largely gone unexamined.",
+        "## Why it matters",
+        "The question touches how far courts will go to test a government's admission of wrongdoing. When a prosecutor's office concedes that a conviction was unsafe, the usual expectation is that the matter ends. Harawa asks whether the Supreme Court's habit of appointing an outside defender changes that, and whether it should. For anyone following the way US courts handle wrongful convictions and capital cases, it is a clear statement of one side of a debate that is likely to recur."
+      ]
+    },
+    {
+      "section": "planner",
+      "headline": "Justice supply: can the YIMBYs and the housing-justice left build a common cause?",
+      "dek": "An essay in Places Journal argues that housing reform needs federal action and a mass movement, and that the pro-supply camp and tenant organisers need each other.",
+      "source": "Places Journal",
+      "published": "2024-08-01",
+      "byline": "Cassim Shepard",
+      "body": [
+        "This is an older essay, but the argument has not dated. Cassim Shepard, the critic in residence at Places Journal, closes a four-part series on resident agency in housing by asking why two camps that want more and better housing so often talk past each other. On one side are the pro-supply “housing units” liberals, the YIMBYs. On the other are the housing-justice activists on the left. His answer is that each has what the other lacks, and that real reform will need both. The publication date is given as August 2024; the essay is Shepard's own argument, not a news report.",
+        "## The scale of the problem",
+        "Shepard opens with figures on the American housing crisis. Almost 80 per cent of households cannot afford a median-priced home. Half of renters are rent-burdened: 10 million households spend more than 30 per cent of income on rent, and 12 million spend more than half. The Eviction Lab tracked over 1.1 million eviction filings in 32 cities across ten states in 2023, and a record 653,104 people were homeless on a single night that year.",
+        "He sees recent policy signals, from the Biden administration and the Harris–Walz campaign, as an opening for a new consensus, and says that reform needs federal action backed by a mass social movement.",
+        "## Beyond “Yes in My Backyard”",
+        "Shepard credits the YIMBY movement with real legislative wins, in Oregon, Montana, Vermont and Florida among other places, but asks whether they have yet lowered costs. He quotes sceptics who doubt that supply alone works, including a pointed example: “If adding supply was going to reduce prices, Vancouver should have the cheapest housing in North America.” He adds that the financialisation of housing distorts supply and demand. Global real estate, he notes, is valued at $217 trillion and makes up about 60 per cent of the world's assets, a figure he takes from Samuel Stein.",
+        "He traces how the movement has changed, from a “build, baby, build” slogan towards a more nuanced “pro-housing” stance, while noting that it tends to avoid explicit moral arguments. He then turns to the racial history of zoning: Buchanan v. Warley in 1917, restrictive covenants and redlining. He praises Minneapolis for abolishing single-family zoning and the Neighbors for More Neighbors campaign for naming racism directly, but argues that YIMBYs must go further and put justice ahead of units. His line is: “We can’t regulate our way out of a housing shortage. We also can’t build our way out of racial capitalism.”",
+        "## From tenant rights to housing justice",
+        "The second half is a history of tenant organising. Shepard recounts the 1907 New York rent strike, led by the teenage organiser Pauline Newman, and the wider tenant movement of the early twentieth century. He looks at how Progressive Era tenement reform brought benefits but also created new imbalances of power, and how tenant unions declined after mid-century as rents rose against incomes. By his figures, median US rent rose 61 per cent in real terms from 1960 to 2016, while median renter income grew 5 per cent.",
+        "He then profiles today's organisers: the Crown Heights Tenants Union, the Kansas City Tenants Union, the Louisville Tenants Union, Housing Justice for All and the Homes Guarantee campaign. He recounts New York's 2019 tenant protection law and the rent-strike organising of the pandemic years. He also points to who gains from the present arrangement: real-estate firms, he says, pay just over 1 per cent in income taxes on average, against about 11 per cent across all industries, and for every $100 in wealth held by white households, Black households hold about $15.",
+        "## A shared programme",
+        "His conclusion is that housing politics should aim at affordability and justice, not deregulation for its own sake. He notes that New York's 2023 “builder's remedy” proposal was dropped after a backlash, a reminder that supply measures without a broad base can fail. The movement he describes would pair the YIMBYs' appetite for legislative change with the tenant movement's capacity to organise and hold power to account. Hence the essay's title and its closing call to “shift its focus from the supply of units to the supply of justice,” which he sums up: “Only then can we start to supply justice.”",
+        "## Why read it now",
+        "Much of the argument here echoes debates elsewhere, including in Britain, where the government's housing plans are judged on how many homes they deliver and for whom. Shepard's point travels well: counting homes is necessary, but who can live in them, on what terms, and with what protection from eviction is what decides whether a housing policy counts as a success. Readers who have followed the Gazette's recent pieces on zoning reform and council housing will find a useful framework here, with the usual caution that this is a single critic's view, written for an American audience."
+      ]
+    },
+    {
+      "section": "goodnews",
+      "headline": "Festival urine, turned into fertiliser, is being tested on a Welsh tree nursery",
+      "dek": "A Bristol start-up that recovers nutrients from festival toilets is now seeing whether its product can grow trees as well as wheat.",
+      "source": "Positive News",
+      "published": "2026-12-21",
+      "byline": "Robin Eveleigh",
+      "body": [
+        "Every summer, festivals collect an enormous amount of human waste, and most of it is treated as a disposal problem. A Bristol company, NPK Recovery, treats it as a source of plant food. It collects urine at festivals including Green Gathering, Boomtown and Green Man and turns it into fertiliser, either in a mobile lab on site or at its laboratory in Bristol.",
+        "## How it works",
+        "The process uses bacteria to recover nitrogen and other plant nutrients from the urine, and produces a liquid fertiliser that has no smell. Independent trials led by the Royal Agricultural University found that it performed as well as a commonly used synthetic fertiliser when growing wheat.",
+        "## The tree trial",
+        "The next test is on trees. The charity Stump Up For Trees is growing up to 4,500 native trees from seed in a three-year trial on the edge of the Brecon Beacons in Wales. It is the first time NPK's fertiliser has been tried on trees. Researchers will assess growth, root development and resilience to stresses such as drought.",
+        "The trial uses 540 litres of fertiliser, made from 1,800 litres of urine collected at Boomtown in 2025. The Forestry Commission has backed the project with £435,627 through its Tree Production Innovation Fund. NPK collected more urine at festivals this summer, which will be made into fertiliser for use in spring 2027, and the company hopes to expand the project to partners in England and Scotland.",
+        "## Why it matters",
+        "NPK's co-founder Lucy Bell-Reeves says: “We can do much better with waste.” On the wider cycle she adds: “Let's break that cycle, stop the waste and sustain our crops and trees in a more circular way.”",
+        "The tree results are years away, so this is an early-stage trial and not yet a proven alternative. But the wheat results suggest the product works in the field, and tree nurseries are a new and useful place to test it."
+      ]
+    }
+  ],
+  "parola": {
+    "word": "pretendere",
+    "pronunciation": "pre-TEN-de-re",
+    "part": "verb, transitive (irregular)",
+    "meaning": "to demand; to expect (something of someone); to claim",
+    "example_it": "Non puoi pretendere che tutti la pensino come te.",
+    "example_en": "You can't expect everyone to think the way you do.",
+    "note": "A false friend: pretendere does not mean to pretend. That is fingere. It comes from Latin praetendere, to stretch out in front, and carries a sense of insisting on something as one's due."
+  }
+}
