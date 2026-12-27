@@ -1,0 +1,107 @@
+{
+  "number": 21,
+  "date": "2026-12-27",
+  "stories": [
+    {
+      "section": "discovery",
+      "headline": "Arctic sea ice is hiding far more life than scientists expected",
+      "dek": "A fine-mesh net under the ice found a year-round community of tiny animals that survives the polar night.",
+      "source": "Alfred Wegener Institute, via ScienceDaily",
+      "published": "2026-12-26",
+      "body": [
+        "Sea ice looks like a lid on a dead ocean. A new study from the Alfred Wegener Institute, Germany's polar research centre, says the water just beneath it is anything but empty. Through the polar night, when the sun does not rise for months, a thin layer under the ice holds a species-rich community of small drifting animals known as zooplankton.",
+        "The work, published in Nature Ecology and Evolution, draws on the MOSAiC expedition, the year-long drift of a research ship frozen into the Arctic ice that began in 2019. The lead authors are Astrid Cornils and Hauke Flores, with 17 co-authors. Their team used a remotely operated underwater vehicle to tow a fine net through the top of the water directly under the ice. The net's openings were only 0.15 millimetres wide, so it caught far smaller animals than many earlier surveys did. The result is described as the first eight-month time series for this habitat.",
+        "## One layer, three jobs",
+        "The zone reaches down to about 50 metres. The authors found that it does a different job in each season. In autumn, from August to September, it is a feeding zone: zooplankton were at their most abundant, and the animals built up carbon and fat reserves. In winter it is mainly a refuge. In spring it becomes a nursery.",
+        "The winter finding is the one that surprised the researchers. From November to February, ice algae became very scarce and phytoplankton, the microscopic plants at the base of the food web, were almost absent. Even so, zooplankton numbers stayed close to their autumn levels. Flores said: \"We did not expect so many zooplankton organisms to remain beneath the ice throughout the entire winter.\"",
+        "Cornils summarised the pattern this way: \"In winter it acts primarily as a refuge, in autumn as a feeding zone where animals can build up reserves.\"",
+        "## How they get through the dark",
+        "The study points to a few strategies. The animals slow their metabolism, live off the reserves they stored in autumn, and feed flexibly when food does turn up. Some species also move up from deeper water in winter, because the darkness lowers the risk of being eaten while food is, relatively speaking, easier to find near the ice.",
+        "## Why it matters",
+        "The authors say the findings could help predict how shrinking sea ice will affect ocean biodiversity, the way carbon is stored in the sea, and fishery resources. They also see the results as supporting the Central Arctic Ocean Fisheries Agreement, which aims to prevent unregulated fishing in the central Arctic Ocean. If the habitat under the ice is this important to so many animals at the bottom of the food chain, then its loss as the ice thins would reach well beyond the plankton themselves.",
+        "The article gives no abundance counts or percentages, so the picture is qualitative rather than a precise census. What it does establish is that a layer once assumed to be nearly barren in winter is a working part of the Arctic ecosystem all year round."
+      ]
+    },
+    {
+      "section": "oyster",
+      "headline": "In praise of Japan's failure to keep up",
+      "dek": "An essayist argues that Japan's caution over new technology may have protected something Silicon Valley does not value.",
+      "source": "Noema",
+      "published": "2026-11-03",
+      "byline": "Michael Fitzpatrick",
+      "body": [
+        "Japan has spent three decades being told it is falling behind. In an essay for Noema, the journalist and broadcaster Michael Fitzpatrick argues that this verdict, however familiar, may be the wrong way round: that Japan's slowness to adopt each new technological and financial fashion has preserved something worth having. It is an opinion piece, written in an anecdotal and partly satirical style, and what follows is his argument, not a settled finding.",
+        "## The decline is real",
+        "Fitzpatrick does not deny the numbers. Japan's nominal GDP fell from second in the world to third in 2010, and to fourth in 2023. Its share of global nominal GDP dropped from about 18 per cent in 1995 to about 3.8 per cent in 2025. On IMF figures cited in the piece, nominal GDP per person has fallen from second in the world to 38th.",
+        "He also notes the missed opportunities. Toyota showed an electric car and a self-driving vehicle about 30 years ago. Japan's AI research was once ahead of the field, though he quotes the AI researcher Yutaka Matsuo saying that perhaps that does not mean a lot now.",
+        "## A story from the press seats",
+        "The essay opens in the British Embassy in Tokyo, where the decor suggests a continuity of British power that Fitzpatrick sees as illusory. He then recalls a trade event in the 2010s at which the then London mayor, Boris Johnson, promoted British contactless payment cards. Fitzpatrick, sitting with the press, knew that Japan had had cashless technology for years. For him the episode captures a pattern: the countries that tell Japan to modernise are often not as far ahead as they imply, and Japan's slowness to adopt a thing is sometimes a choice, not an inability.",
+        "## Institutions built for caution",
+        "Fitzpatrick argues that Japan's institutions are designed for caution, and that this has costs and benefits. Universities are pushed to create what the policy language calls globally competitive companies, but he says they are poorly suited to the task. The go-global framing is often hollow, he adds, since many founders do not speak English.",
+        "His cautionary case is Takefumi Horie, whose Livedoor company bid for Nippon Broadcasting in 2005. The bid failed. Horie was later convicted of securities violations and served about 21 months of a two-and-a-half-year sentence. Fitzpatrick presents this as evidence that Japan's establishment punishes Anglo-American-style disruption, and that the punishment is part of how the system defends itself.",
+        "## What caution protected",
+        "The other side of the ledger is social cohesion. He cites a 2006 government survey in which nearly 70 per cent of responding companies considered employees important stakeholders, and 90 per cent planned to keep long-term employment. The argument is that this commitment to workers is not a quirk to be reformed away but the thing Japanese caution has protected. In the words of one line in the essay, \"their limbic caution has preserved livelihoods.\"",
+        "A Tokyo technology journalist he quotes puts the contrast this way: \"Ultimately, Silicon Valley is not primarily optimized to maximize human wellbeing.\" And then: \"It is optimized to maximize returns.\"",
+        "## The larger point: choosing technologies",
+        "The essay's wider claim is aimed at what it sees as technological determinism, the idea that societies must adapt to whatever arrives. Fitzpatrick points to UNESCO's 2021 call for human oversight of artificial intelligence and argues that a society should decide which technologies serve it and which do not. On this view a country that takes longer to adopt something has at least asked whether it wants to.",
+        "## How to weigh it",
+        "There are obvious objections, and the essay's own evidence invites some of them. Many of its claims rest on unnamed sources or the author's own observations, and he describes Japan's AI rules as being as loose as those in the United States, which sits oddly with the idea of a country that carefully chooses its technologies. Falling per-person income is also hard to treat as a mere side effect of caution. A decline from second to 38th is a heavy price, and those who bear it may not feel they chose it.",
+        "Still, the essay is a useful counterweight to the usual story. The ending, a joke set in Vienna, is a reminder of how the piece is meant to be read: with a smile, and as a provocation. Its question is whether a country that fell behind on speed kept something more important, and whether the countries now racing toward artificial intelligence have asked the same question of themselves."
+      ]
+    },
+    {
+      "section": "planner",
+      "headline": "Water pipes are holding up 67,000 homes, builders say",
+      "dek": "A housebuilders' report finds that inadequate water and wastewater capacity is stalling sites even after planning consent.",
+      "source": "Planning Geek, on a Home Builders Federation report",
+      "published": "2026-12-27",
+      "byline": "Ian Walmsley",
+      "body": [
+        "Tens of thousands of new homes in England and Wales are waiting not on planning permission or on builders, but on pipes. The Home Builders Federation, the trade body for housebuilders, estimates that inadequate water infrastructure is holding up about 67,000 proposed homes. More than 15,000 of them are affordable homes. The findings are in a report titled A Drain on the Nation, published online over the Christmas period and reported by Planning Geek on 27 December.",
+        "## What the report found",
+        "The estimate covers delays across 92 development projects, involving both drinking water supply and wastewater capacity. The HBF surveyed its members, and more than 90 per cent of those who responded said they had run into capacity-related difficulties over the previous three years. Because the research rests on member responses, it is not an official census of every delayed development, and it comes from an industry body with an interest in the answer.",
+        "The delays are unevenly spread. About 20,000 homes are in the Anglian Water area and about 12,000 in the Thames Water area. Across five English water companies, roughly 60,000 homes are affected in total. In Wales, almost 3,000 homes are involved.",
+        "## How long the wait is",
+        "Several developers told the HBF that network modelling and off-site upgrades took nine to 12 months after planning consent had already been granted, and that in some cases the wait exceeded two years. This matters because planning reform in England has mostly aimed at the stage before consent. A site can win permission and then sit idle while the water company works out whether the local network can take the extra homes.",
+        "The report is not the first of its kind. Earlier HBF research found about 30,000 homes affected by wastewater constraints alone. Planning Geek warns that the scope of the two studies differs, so the totals should not be used to calculate a year-on-year increase. The figures show that the problem is large, not that it has grown by a particular amount.",
+        "The affordable homes are worth singling out. More than 15,000 of the stalled homes are in that category, which means the delay falls on households waiting for lower-cost places to live as well as on developers waiting to sell. The report does not say how many of those homes depend on public funding deadlines, so the cost to individual schemes cannot be judged from the headline figure alone.",
+        "## Who pays, and who is responsible",
+        "The HBF's chief executive, Neil Jefferson, said: \"It is unacceptable that tens of thousands of new homes are being held up by inadequate water infrastructure.\" The federation also pointed to money: it estimates that water companies take in about £800 million a year from infrastructure charges and adopted assets, based on company financial information.",
+        "Water UK, the industry body for the water companies, takes a different view. As reported by The Guardian on 26 December, it says developer charges do not fund the expansion of treatment works capacity, and that separate planning permissions can delay infrastructure investment. In other words, each side points to the other's part of the process: builders say the companies should provide capacity sooner, and the companies say the system does not give them the money or the certainty to build ahead of demand.",
+        "The government's position is that its water delivery taskforce is already addressing capacity constraints, and that stronger regulation and infrastructure investment are planned. Planning Geek notes that the wider government plan proposes nine major reservoirs.",
+        "## What the HBF wants",
+        "The federation's proposals are mostly about coordination. It wants water companies' investment programmes for 2030 to 2035 to reflect housing targets, with clearer information on where capacity exists, funded programmes of upgrades, clearer guidance on planning conditions, and closer alignment between water planning and the preparation of strategic and local plans.",
+        "The last point is the structural one. Local plans set where homes should go, and water companies' investment cycles run on a separate timetable. If the two are not lined up, a council can allocate land for thousands of homes in an area where the network cannot yet serve them, and the delay appears only afterwards, as a stalled site. Whether the HBF's numbers hold up to independent scrutiny remains to be seen, but the sequencing problem it describes is a plausible and well-defined one, and it sits behind many of the national targets for new homes."
+      ]
+    },
+    {
+      "section": "goodnews",
+      "headline": "Global wildfire emissions fall to a 24-year low",
+      "dek": "Less land-clearing burning in Africa pulled the world total down, even as Indonesia, Spain and Canada had severe seasons.",
+      "source": "Good Good Good, with Nature World News and Copernicus",
+      "published": "2026-12-26",
+      "body": [
+        "Global emissions from wildfires have fallen to their lowest level in 24 years, according to the Copernicus climate service of the European Union. The figure comes from Copernicus's annual review of fire emissions, released on 16 December and picked up this week in Good Good Good's weekly roundup of good news.",
+        "As of 12 December, fires worldwide had released about 1,320 million tonnes of carbon in 2026. That is the lowest total in Copernicus's record, which now runs for 24 years. The total only covers fires up to that date, so the final annual number could shift slightly.",
+        "## Why it fell",
+        "The main reason is less seasonal burning in tropical Africa, where farmers often set fires to clear land. Fewer of those fires across the continent was enough to pull the global total down.",
+        "## Not a quiet year everywhere",
+        "The good news comes with a large caveat, and the reports are clear about it. Several regions had severe fire seasons. In Indonesia, El Niño intensified fires from late July, and emissions through September reached 125 million tonnes of carbon, the third-highest in the dataset after 2015 and 2006. The fires caused widespread haze and very poor air quality.",
+        "In Europe, Spain recorded its second-highest annual fire emissions on record, at 3.5 million tonnes of carbon, and fires in south-western France forced 200,000 evacuations, fuelled by summer heatwaves. In Canada, wildfires intensified in June and July, with emissions comparable to 2023 and 2014, and smoke worsened air quality across the Great Lakes region and the north-eastern United States.",
+        "As Nature World News put it in its report on the review, a quiet global year does not mean every region had a quiet fire season.",
+        "## How to read the number",
+        "Copernicus estimates emissions from satellite observations of the heat given off by fires, combined with models that calculate how much carbon was released. These are model-based estimates, not direct measurements of every fire. And a single low year is not the start of a long-term decline: Copernicus senior scientist Mark Parrington is reported as saying El Niño is expected to affect fire emissions in other regions in 2027.",
+        "So this is a real piece of good news, but a measured one. Less land-clearing burning in Africa has made the global picture better, while the places that did burn, burned badly."
+      ]
+    }
+  ],
+  "parola": {
+    "word": "sostenere",
+    "pronunciation": "so-ste-NEH-re",
+    "part": "verb (transitive)",
+    "meaning": "to support, to hold up; to maintain or argue a claim; to sit an exam",
+    "example_it": "Il governo sostiene che i ritardi dipendono dalle imprese idriche.",
+    "example_en": "The government maintains that the delays are down to the water companies.",
+    "note": "From Latin sustinere, 'to hold from below'. In Italian, sostenere un esame means to take an exam, and sostenere una tesi means to argue a thesis."
+  }
+}
