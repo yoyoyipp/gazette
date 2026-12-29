@@ -1,0 +1,115 @@
+{
+  "number": 23,
+  "date": "2026-12-29",
+  "stories": [
+    {
+      "section": "discovery",
+      "headline": "Ancient proteins reveal the first Denisovan forearm bone, in a cave in Yunnan",
+      "dek": "Researchers sifted 60,000 bone fragments and identified five Denisovan remains by their proteins, since the bones were too old for usable DNA.",
+      "source": "Chinese Academy of Sciences, via ScienceDaily",
+      "published": "2026-12-28",
+      "body": [
+        "For years the Denisovans, a branch of early humans known from Siberia, Tibet and Laos, have been described mostly through a few teeth, jaw pieces and scraps of DNA. A study in Nature, led by Professor Qiaomei Fu of the Institute of Vertebrate Paleontology and Paleoanthropology in Beijing, adds a good deal to that short list: five new Denisovan fossils from Bianfu Cave in Yunnan Province, south-west China, including the first known Denisovan forearm bone.",
+        "## Finding them in a pile of fragments",
+        "The team started with more than 60,000 bone fragments from the cave. Most are animal bone, and most are too broken to identify by eye. The researchers first screened the pieces by appearance, then used a method called ZooMS, which reads the pattern of proteins preserved in a bone and so tells you what kind of animal it came from. Of 22 candidates, three turned out to be human relatives: two fragments of skull and a piece of the upper end of a radius, the forearm bone on the thumb side. They also studied two teeth from the same deposit, a lower premolar and a lower molar, both from males.",
+        "## How they knew they were Denisovan",
+        "Proteins last far longer than DNA in warm places, which is why this approach matters. All five specimens carry a particular variant in a collagen protein that so far has been found only in Denisovans. When the researchers placed the protein sequences on an evolutionary tree, all five grouped with Denisova 3, the well-studied Denisovan fossil from Siberia, with complete statistical confidence. That agrees with earlier studies of ancient DNA.",
+        "The fossils are old. The main layer dates to roughly 134,000 to 148,000 years ago, and one skull fragment comes from a deeper layer of around 150,000 to 167,000 years ago, both within a cold glacial period.",
+        "## What the bones suggest",
+        "The skull fragments have a thickness pattern like that of other archaic humans in East Asia from the later Middle Pleistocene. The forearm bone is the more unusual find. Its large upper end and the inward-facing attachment for the biceps resemble Neanderthal bones, while its overall shape and the cross-section of its shaft look more like those of modern humans. The authors suggest this mixture may reflect the particular physical demands and behaviour of Denisovans, though a single bone cannot say much about how they lived.",
+        "The cave itself may be the bigger story. According to the researchers it is now the richest known source of Denisovan fossils outside Denisova Cave in Siberia, and it fills a gap on the map of where these people lived. They propose that the warmer Yunnan-Guizhou Plateau, with plenty of food, may have worked as a refuge during the cold stretch when these fossils were laid down."
+      ]
+    },
+    {
+      "section": "oyster",
+      "headline": "When a lab can make the crop: the case for a severance levy on substitutes",
+      "dek": "A historian argues that synthetic biology will do to coffee, cocoa and diamonds what chemistry once did to indigo, and says Europe should make the winners pay.",
+      "source": "Noema",
+      "published": "2026-11-19",
+      "byline": "Benjamin Siegel",
+      "body": [
+        "The essay is by Benjamin Siegel, a historian at Boston University and the author of Markets of Pain. It begins at a salmon farm in Norway's Hardangerfjord, where automated feeders drop pellets to more than a million fish. Those pellets are made from grains, legumes and a synthetic dye, but also from processed smaller fish. In Chimbote, Peru, a fishing suspension tied to El Niño has left the plants that make fishmeal from anchoveta idle. Siegel's point is that the two places are linked, and that the link is fragile. Salmon farmers have already swapped some fishmeal for plant protein, and fish oil may be next, as omega-3 fats can now be made from fermented algae and from engineered canola. Those alternatives are still dear. If they become cheap, a whole industry in Peru loses its customers.",
+        "## An old cycle, speeding up",
+        "Siegel argues that capitalism repeats a pattern. A natural resource is harvested, jobs and supply chains grow around it, and then a laboratory version arrives. Production moves away from the region that depended on it, even if the original survives as a luxury. His historical examples are many. German chemists synthesised alizarin from coal tar in 1868, and by the following year a cheaper process had cut the ground from under European and Levantine growers of madder. Synthetic dyes hit cochineal producers in Oaxaca and the Canary Islands and indigo growers in eastern India. Chile's nitrate exports declined once the Haber-Bosch process made ammonia from air. Nylon and rayon undercut Japanese silk, Bengali jute and Tanganyikan sisal. Synthetic insulin ended the need for animal pancreases.",
+        "What is different now, he says, is the speed and reach. Protein language models, synthetic biology and precision fermentation can search for and produce useful compounds far more systematically. Microbe-made egg and whey proteins are already on sale. Firms are working on substitutes for coffee and cocoa, which would threaten millions of smallholders even if the imitations are imperfect. Control of production shifts to whoever owns the datasets, patents and fermentation tanks. Siegel does not treat this as simply bad: lab production could reduce forced labour and exposure to climate shocks. But the risk falls on regions with little say in the outcome.",
+        "## Two places on the edge",
+        "He picks out two countries. Botswana built schools, hospitals and roads on diamond revenue, and lab-grown stones and softer demand for mined ones now threaten those public finances. Malawi depends heavily on burley tobacco, and nicotine for vapes and pouches can be extracted from scraps or made synthetically, which could weaken demand for the leaf even if people keep using nicotine.",
+        "## What has been tried",
+        "The record of managed transitions is mixed. Turkey's 1971 poppy ban promised compensation but offered no workable alternative. Better examples exist. The EU's 2006 sugar reform created a restructuring fund of about 6.2 billion euros, financed by a levy on quota holders, which paid for factory closures, grower payments and regional diversification. The American tobacco buyout of the mid-2000s was paid for by manufacturers and importers. Peru's 2008 anchoveta reform had quota holders pay for retraining, retirement and small-business support.",
+        "Schemes to share the profits of biological discoveries have mostly underdelivered. South Africa agreed to share hoodia royalties with the San, but the compound was never commercialised. A similar agreement over the mamala tree also produced no product. South Africa's rooibos levy is a rare working example. The Nagoya Protocol of 2010 is poorly implemented, and by October 2026 the Cali Fund, set up to channel money from the use of genetic data, had received just over 10,000 dollars from five contributors.",
+        "## The proposal",
+        "Siegel's answer is an EU-based severance levy on substitutes. It would apply once a substitute passes a sales threshold or measurably cuts demand for the original commodity. The levy would shrink over a fixed period and feed transition trusts in producing regions. He ties it to the EU's deforestation rules, which take effect at the end of 2026 for coffee, soy and cocoa. In Ghana and Côte d'Ivoire, trusts could pay for crop diversification, forest restoration and local processing, and could hold equity or revenue shares in the substitutes. In Peru, a levy on algal omega-3 could convert fishmeal sites, clean polluted bays and support scallop and oyster farming.",
+        "He is candid about the weaknesses. Trusts could be captured by lobbyists, and aid must not harden into a permanent subsidy for a declining crop, as he says has happened with India's opium fields. His closing note is that chemists have been separating products from their places of origin since the madder experiments, and that the new tools make the separation faster. The policy question, in his view, is whether the affected regions get the means to build something else before the market disappears."
+      ]
+    },
+    {
+      "section": "gavel",
+      "headline": "The administration asks the Supreme Court to pause a ruling on $4 billion of homelessness grants",
+      "dek": "At issue is whether HUD or a federal judge decides how the money is awarded, and whether a 13-year-old 'housing first' approach must stay.",
+      "source": "SCOTUSblog",
+      "published": "2026-12-28",
+      "byline": "Amy Howe",
+      "body": [
+        "On Monday the Trump administration went back to the Supreme Court's emergency docket, this time over homelessness funding. It asked the justices to pause an order from a federal judge in Rhode Island in a case called Department of Housing and Urban Development v. National Alliance to End Homelessness.",
+        "## How the dispute began",
+        "The background is a July 2025 executive order that told the Department of Housing and Urban Development to end its support for 'housing first' policies, which put people into permanent housing before asking them to meet other conditions. For fiscal 2026, Congress provided just over 4 billion dollars for the main homelessness grant program. HUD set aside 1.3 billion of that for transitional housing and supportive services, a shift from its earlier approach, and Secretary Scott Turner also introduced new criteria for awarding the money.",
+        "Nonprofits and state and local governments sued. On 20 November, Judge Mary McElroy struck down some of the new criteria and ordered the government to go ahead with the awards. She found that the reallocation toward transitional housing went beyond HUD's authority, and that some of the criteria were unlawful or poorly explained.",
+        "## What the government says",
+        "The 1st Circuit declined to pause her order but agreed to speed up the appeal, with oral argument set for 11 February 2027. The administration did not wait for that. Solicitor General D. John Sauer asked the Supreme Court for a stay, and for an administrative stay in the meantime. He argued that the judge had 'effectively seized control of the Nation's largest funding program for services for the homeless', and that she was 'forcing this Administration to maintain a 13-year-old policy'. HUD, he said, has broad discretion to decide how to select projects, and that choice belongs to the agency rather than to a court.",
+        "## What happens next",
+        "Justice Ketanji Brown Jackson, who handles emergency applications from that circuit, has set 2 p.m. Eastern on 4 January 2027 for the challengers to respond. The full Court could rule at any point after that. The question for the justices is narrow in form, whether to let HUD's new approach take effect while the appeal runs, but the practical stakes are large for the shelters, outreach programs and housing providers that depend on this annual grant round.",
+        "It is also a reminder of how much law now gets made on the emergency docket. A decision on a pause is not a ruling on whether HUD acted lawfully, but it often decides what happens on the ground for months, and here it would decide whether over 4 billion dollars reaches providers under the old criteria or the new ones."
+      ]
+    },
+    {
+      "section": "planner",
+      "headline": "576 homes near Penarth: half of them affordable, and all designed to run at net zero",
+      "dek": "Barratt Redrow says it has outline permission for a large Vale of Glamorgan scheme whose application reference dates it to 2020, with a school and a community hub.",
+      "source": "Planning Geek",
+      "published": "2026-12-29",
+      "byline": "Ian Walmsley",
+      "body": [
+        "Barratt Redrow has announced that it has secured outline planning permission for 576 homes at Upper Cosmeston Farm, on land off Lavernock Road near Penarth in the Vale of Glamorgan. The announcement was dated 24 December, and Planning Geek reported it on 29 December. It is a useful scheme to look at because it combines a high share of affordable housing, a tough energy target and an unusually long and winding route through the Welsh planning system.",
+        "## What is proposed",
+        "Half the homes, 288, would be affordable. Of those, 219 would be for social rent and 69 for low-cost home ownership. The other 288 would be market homes. The scheme also includes a primary school, community facilities and public open space, and the historic farm buildings would be turned into a community hub, with walking and cycling links to the nearby country park and the coast.",
+        "The energy plans are the part the developer stresses most. Nigel Palmer, managing director of Barratt David Wilson Homes South Wales, said: \"Every home will be designed to achieve net zero carbon emissions in operation.\" The plans involve ground-source heat pumps, solar panels, batteries and coordinated energy controls, and Cardiff University has been appointed to assess how the homes actually perform once they are lived in. That last detail matters, because the gap between designed and measured energy performance has been a recurring weakness in new housing.",
+        "## A long road",
+        "The application, reference 2020/01170/OUT, has a long history. The council's planning committee resolved to approve it in March 2024, but only subject to outstanding requirements including a section 106 agreement, the legal deal that fixes what the developer must provide in return for permission, such as affordable homes and the school. Then the Welsh Government became involved. A development contract between the Welsh Government and Barratt Redrow dates from October 2025, and a call-in request, which would take the decision away from the local council and put it with Welsh ministers, was made that month. Planning Geek notes that the Welsh Government's casework list dated 15 December 2026 still showed that request as under consideration by a case officer.",
+        "That raises a question the company's announcement does not answer. Barratt Redrow says outline permission has been secured, but it does not give the date of the decision or explain how the call-in was resolved. Planning Geek says it has not independently checked the formal decision notice. Readers should treat the permission as the developer's claim until the notice is published, and the company's statement is the only account of the outcome so far.",
+        "## What outline permission does and does not do",
+        "Outline permission settles the principle of development and the broad scale, but not the detail. Further surveys and detailed applications, covering matters such as layout and design, must follow before anyone can start building. So the 576 homes are a long way from being built, and the heat pumps, batteries and monitoring are plans rather than facts on the ground.",
+        "## Why it is worth watching",
+        "The scheme shows several tensions of current housing policy at once. Half of the homes being affordable, and most of those for social rent, is a high proportion by the standards of volume housebuilders, and it is the sort of mix that governments say they want. Yet the application reference points to 2020, so it has taken years to reach a reported outline permission. For anyone interested in why housing supply is slow, a case in which the committee had said yes in 2024 and the question was still being processed in late 2026 is a good example of how much time can go into legal agreements and government review after the political decision has been made.",
+        "The energy choices are also worth a note. Ground-source heat pumps draw warmth from the earth beneath the site and cost more to install than air-source units, so pairing them with solar panels and batteries is a considered, rather than a minimal, way to reach the net zero target. Whether that holds up under the cost pressures of detailed design is the open question. The test will come in the detailed applications and in whether the net zero promise survives them. For now this is a reported permission for a large, mostly social-rent-led scheme, with the paperwork still to be confirmed."
+      ]
+    },
+    {
+      "section": "goodnews",
+      "headline": "The WHO's year in health: fewer HIV infections, fewer TB deaths, and eight countries rid of trachoma",
+      "dek": "A review of 2026 lists real gains in vaccines, disease elimination and tobacco control, while warning that progress toward universal health cover has slowed.",
+      "source": "UN News, citing the World Health Organization",
+      "published": "2026-12-28",
+      "body": [
+        "UN News has published a list of twelve reasons to be hopeful about global health, drawn from the World Health Organization's review of the year. It is a summary rather than a single breakthrough, but the numbers are worth setting down.",
+        "## Fewer deaths from old killers",
+        "Global life expectancy reached 73.3 years in 2023, the latest year with full data. New HIV infections fell by 40 per cent between 2010 and 2024, and deaths from tuberculosis are down 35 per cent since 2015. Global tobacco use has fallen 27 per cent since 2010, and at least 80 countries strengthened their tobacco and nicotine laws between 2025 and 2026. Some 82 per cent of countries now have a national cancer control plan, up from 50 per cent in 2010. Several districts in Rwanda are making progress toward eliminating cervical cancer.",
+        "## Vaccines and eliminations",
+        "Through the Big Catch-Up initiative, which ran from 2024 to 2026, more than 150 million doses reached over 21 million children in 36 countries who had missed routine shots. The WHO says vaccines have saved more than 150 million lives in 50 years, with measles vaccination alone accounting for more than 60 million. Measles vaccination has reached 3.3 million people in 17 African countries since 2024.",
+        "Eight countries were certified this year as having eliminated trachoma, the eye infection that can cause blindness, among them Algeria, Eritrea, Libya, Namibia and Tunisia. Guyana eliminated mother-to-child transmission of HIV and syphilis, and Bhutan was certified malaria-free in December. A malaria vaccine prevented about one in eight deaths among eligible children in Ghana, Kenya and Malawi over four years, and malaria control has prevented an estimated 2.5 billion cases and 15 million deaths since 2000.",
+        "## Other gains",
+        "Bangladesh brought maternal mortality below 140 per 100,000 live births, meeting its target ahead of 2030. AI is being used to read chest X-rays for tuberculosis, particularly where radiologists are scarce. Seventeen countries are on track to cut premature deaths from non-communicable diseases by a third by 2030, and more than 120 countries have made strengthening public health systems a priority with WHO support. The WHO aims for every country to spot new outbreak threats within 24 hours by 2030, and over 125 countries already use its threat-monitoring system.",
+        "## The caveats",
+        "The same review is frank about what is going wrong. The WHO declared the Bundibugyo Ebola outbreak in the Democratic Republic of Congo a public health emergency of international concern on 17 May 2026, and vaccine and treatment trial results are expected in early 2027. The organisation also warns that progress toward universal health coverage has slowed. Good news in this field tends to come from sustained, unglamorous work, and these figures are best read that way."
+      ]
+    }
+  ],
+  "parola": {
+    "word": "svelare",
+    "pronunciation": "sve-LAH-re",
+    "part": "verb, transitive",
+    "meaning": "to reveal; to unveil; to disclose something that was hidden",
+    "example_it": "Il museo ha svelato una nuova scoperta questa settimana.",
+    "example_en": "The museum revealed a new discovery this week.",
+    "note": "From Latin velare, 'to veil', with the s- prefix that undoes an action, so literally 'to take the veil off'. Used for secrets, plans and statues alike: svelare un segreto, svelare un monumento."
+  }
+}
