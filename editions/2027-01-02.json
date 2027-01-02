@@ -1,0 +1,102 @@
+{
+  "number": 27,
+  "date": "2027-01-02",
+  "stories": [
+    {
+      "section": "discovery",
+      "headline": "CERN's ATLAS team sees a hint of something physicists predicted fifty years ago",
+      "dek": "An unexpected surplus of evenly spread proton collisions could be the first sign of a QCD instanton, but the result is a preprint and far from settled.",
+      "source": "University of Bonn, via ScienceDaily",
+      "published": "2027-01-01",
+      "body": [
+        "Physicists working with the ATLAS experiment at CERN's Large Hadron Collider have reported an unexpected surplus of a particular kind of proton collision. The University of Bonn, whose researchers led the analysis with colleagues from Oxford and Prague, says it could be a first hint of something theorists have predicted for about fifty years and never directly seen: a QCD instanton.",
+        "## What an instanton is",
+        "Quantum chromodynamics, or QCD, describes the force that binds quarks together inside protons and neutrons. An instanton is a rare transition between two different configurations of that force's field. The Standard Model predicts such transitions, but the usual calculation methods struggle to describe them, so they have stayed theoretical.",
+        "The prediction is specific about what one would look like in a collision. It should produce a large number of low-energy particles, flung out almost evenly in every direction rather than in the tight jets of ordinary collisions. The trouble, as Bonn's Matthias Schott explains, is that ordinary collisions can sometimes look very similar, which makes it hard to say that any single event is an instanton signal.",
+        "## How they looked",
+        "The team used a neural network, a kind of pattern-recognising software, trained to learn what typical collisions look like from the tracks that charged particles leave in the detector. Against that expectation, ATLAS saw more evenly spread collisions than the model could account for. The study is titled as a search for the low-mass, isotropic signature of QCD instantons in collisions at 13 teraelectronvolts.",
+        "## Why it matters, and why to be careful",
+        "If the excess does turn out to be instantons, the result would let physicists, in Schott's words, \"begin to measure the topological structure of empty space\". Alan Barr of Oxford says it would allow the study in a laboratory of the kind of field structure that is otherwise only written about in equations.",
+        "The work also touches one of physics' big puzzles, why the universe contains so much more matter than antimatter. The researchers are careful here: instantons do not themselves tip that balance, but related processes that involve protons, neutrons, electrons and neutrinos might require similar field structures, so understanding instantons could help.",
+        "There are real caveats. The paper is a preprint on arXiv, dated 17 November 2026, and has not been through peer review. The release describes the result only as a hint and gives no figure for its statistical strength, so that would have to be read in the paper itself. The team also stresses that they have not established instantons as the cause, that ordinary collisions can mimic the signal, and that the analysis leans on a neural network's model of what ordinary collisions look like. The result is consistent with the Standard Model and does not, on its own, point to new physics.",
+        "The next steps are modest and sensible. Ynyr Harris of Bonn says \"the challenge now is to find out whether the same explanation holds for other types of collisions\". The group plans to look at other collision types, including events in which one or both protons stay intact, and to try different analysis methods. If the same excess shows up in independent checks, the hint will get harder to dismiss; if it vanishes, it will have been a useful lesson in how tricky this signal is.",
+        "For now it is best read as an interesting lead rather than a discovery. Instantons have been predicted for about fifty years without being seen directly, and this is described as the first search for them at the LHC."
+      ]
+    },
+    {
+      "section": "oyster",
+      "headline": "Louis Hartz's warning: why America could not see its own liberalism",
+      "dek": "A historian argues that a classic 1955 book has been misread as a celebration, when it was a warning about a country unable to imagine alternatives.",
+      "source": "Aeon",
+      "published": "2026-12-14",
+      "byline": "Harvey Neptune",
+      "body": [
+        "In December Aeon ran an essay by Harvey Neptune, a historian at Temple University, that sets out to rescue one of the most cited and least read books in American political thought. The book is Louis Hartz's The Liberal Tradition in America, published in 1955. Neptune's argument is that it has been misunderstood almost from the start, and that its real message is closer to a warning than a celebration.",
+        "## A book taken for the wrong thing",
+        "Hartz, a Harvard historian, argued that American political life had been shaped by a single shared assumption: the liberal, property-loving ideas of John Locke. Because North America never had a feudal order to overthrow, Locke's liberalism did not have to win a fight. It simply seemed obvious. Europe's liberalism was born in struggle with aristocrats and churches. America's felt like common sense, and a political culture that cannot see its own assumptions has trouble imagining any alternative to them.",
+        "Readers often took this as a flattering story about American exceptionalism, and later critics filed Hartz under Cold War liberalism. Neptune says both readings miss the point. The book won acclaim and became a classic that students were often assigned and rarely finished. When it received the Lippincott Award in 1977, the committee called it \"never a safe book\". Part of the confusion, Neptune suggests, is style: Hartz was erudite, ironic and fond of obscure references, and his jokes were easy to read as endorsements.",
+        "## Against the story of heroes and villains",
+        "Hartz was aiming at the Progressive historians of the early twentieth century, among them Parrington, Turner and the Beards, who told American history as a running conflict between the people and the interests. Hartz thought this gave every villain a hero and ignored how much the two sides shared. Neptune quotes his verdict that the problem with Progressive history is \"not that it is Progressive but that it is American\".",
+        "The same thinking runs through Hartz's account of the founding and the decades after it. He saw the Revolution as conservative rather than revolutionary, led by pragmatic men with no old order to destroy. In the Jacksonian era he saw Whigs and Democrats fighting loudly over details while agreeing on what he called democratic capitalism, so that, as he put it, \"the quarrel preceded the kiss\".",
+        "## The South, the Gilded Age and the missing left",
+        "Neptune gives space to Hartz's treatment of the South. Southern thinkers such as Fitzhugh and Calhoun tried to build a defence of slavery that rejected liberalism, but Hartz argued that they never escaped Lockean ideas and that their reactionary thought ended up incoherent. To reconcile slavery with a liberal democracy, white supremacy did the work, a pattern later historians would call Herrenvolk democracy, meaning a democracy for the dominant group only.",
+        "After the Civil War, Hartz argued, American elites built a nationalist culture around the self-made man, with Horatio Alger's fiction as its emblem. That culture had two faces. One was the promise of success for anyone who tried. The other was the policing of dissent, which made socialism a kind of national heresy. Neptune points to the Palmer raids of 1919 and 1920 as an example. Hartz also faulted the left itself: Progressives accepted the Alger myth and settled for breaking up trusts, while Marxist intellectuals avoided the uncomfortable fact of solidarity between elites and ordinary Americans.",
+        "## Native fascism",
+        "The warning comes at the end. Hartz saw the New Deal as pragmatic improvisation rather than a break with Locke, and he feared that a society so sure of its own righteousness, and so unpractised at dealing with dissent, was exposed to what he called \"native fascism\". It would arrive, he thought, in the name of nationalism rather than class. The anticommunist frenzy of the early Cold War looked to him like a demonstration. He urged a new consciousness that combined an understanding of oneself with an understanding of others.",
+        "Neptune also finds a second Hartz in the follow-up volume, The Founding of New Societies, from 1964. It compared the United States, Canada, Australia, South Africa and Latin America as \"fragments\" thrown off by European expansion, and called on young people in those places to reject nationalism for a more cosmopolitan outlook. Neptune reads this as evidence that Hartz was a postcolonial and settler-colonial thinker before the words were in use.",
+        "Hartz (1919 to 1986) withdrew from academic life in the 1970s because of mental illness and died in Istanbul. Neptune closes on what he sees as the real loss: not the man's decline but the way his critical insight has been buried under a misreading, just when a nation unsure of its own liberal consensus might most need it.",
+        "This is one historian's reading of another, and a left-leaning one, in an essay that takes a clear side on how Hartz should be understood. Readers who know the book may disagree. As an introduction to why a 1955 study of American political culture is being argued about again, it is a good place to begin."
+      ]
+    },
+    {
+      "section": "planner",
+      "headline": "California's new housing laws start on New Year's Day",
+      "dek": "Fewer hearings, fewer appeals and lower fees for townhomes, small units and infill, with the big bill numbers laid out.",
+      "source": "Holland & Knight, with Bay Area Brief",
+      "published": "2026-12-28",
+      "body": [
+        "California's big package of new housing laws takes effect on 1 January 2027. The law firm Holland & Knight published a detailed guide in October, and a Bay Area local news site summarised it at the end of December. Taken together, the laws push in one direction: fewer hearings, fewer appeals, shorter waits and lower fees for homes that meet the rules. The list is long, so this is a tour of the parts that matter most.",
+        "## Faster approval for townhomes and infill",
+        "AB 1751 creates an approval route for townhome developments of up to 150 units that does not go through the usual environmental review or discretionary hearings, provided a project meets objective local standards. Several related bills speed the steps around it. SB 1169 doubles the initial life of a tentative subdivision map from 24 to 48 months. AB 1621 limits plan checks to two rounds and shortens appeal deadlines, to 30 business days for projects of 25 units or fewer and 45 for larger ones. SB 677 bars third-party appeals of subdivision decisions on qualifying urban infill sites, although the applicant keeps the right to appeal.",
+        "## More room for small homes",
+        "AB 956 lets owners of a lot with a single-family home add two detached accessory dwelling units of up to 800 square feet each, with setbacks of no more than four feet. SB 1117 removes impact fees on the first 750 square feet of an accessory unit where fewer than two are proposed. SB 1116 updates the Starter Home Revitalization Act, which covers small-lot subdivisions of ten or fewer lots or units. It voids private covenants that would block such projects, raises the minimum floor-area ratio from 1.0 to 1.25 and caps front setbacks at 10 feet. One exception is notable: SB 1090 pauses the act from 2026 to 2030 in two Altadena postcodes hit by the 2025 Eaton fire.",
+        "## Density bonuses and affordability",
+        "AB 2433, the Affordable Homeownership Bonus Law, gives for-sale projects that meet affordability thresholds two additional incentives or concessions and requires local governments to apply the density bonus law actively. AB 2480 adds a stackable bonus for student housing near campuses. SB 1383 says density bonus concessions may not wipe out local labour standards on wages and hours, with exceptions such as buildings under 85 feet. AB 2128 stops providers of federally assisted housing from imposing work requirements or term limits unless federal law demands them.",
+        "## Fewer lawsuits, fewer surprises",
+        "A second group of bills aims at the legal risk that often holds up projects. SB 1344 raises the maximum bond a challenger may have to post from $500,000 to $1 million, and SB 916 extends the bond requirement to challenges against student housing. On environmental review, SB 958 says a height increase alone is not a significant impact for qualifying infill projects, and AB 1732 extends an affordable-housing exemption to public university and college housing, with its sunset pushed to 2037. SB 1014 lets applicants request a non-binding estimate of infrastructure costs, which a city or county must answer within 30 business days.",
+        "## Planning and supply",
+        "AB 2074 requires the state's biggest transit cities, including Los Angeles, San Jose, San Diego, San Francisco, Sacramento, Oakland and Long Beach, to designate at least one regional transit hub district by 1 July 2027, with standards that allow downtown housing at 60 or more units per acre. SB 79, the earlier transit upzoning law, gets a narrower historic-district exclusion under AB 2576. Factory-built housing gets help too. AB 1815 stops local governments from imposing modular-building standards that differ from the state code, though a bill that would have financed factory-built production, AB 2166, was vetoed by Governor Newsom.",
+        "## What to make of it",
+        "Almost everything here is about process, and process is where a lot of California's housing shortage lives. The bills do not build a single home on their own. They make it cheaper and quicker to build the kinds of homes that already fit local rules, and they make it harder to delay them. Whether that is enough depends on the market, construction costs and how willingly cities apply the new rules.",
+        "There are limits to what this account can say. Holland & Knight is a law firm writing for developers and property professionals, so its framing is that of the people who build. The Bay Area piece added no figures of its own, and details can change in court and in local practice. The bill numbers and provisions above come from the firm's October guide and should be checked against the statutes before anyone relies on them. The new year will show which of them change the numbers on the ground."
+      ]
+    },
+    {
+      "section": "goodnews",
+      "headline": "84 million donations: what GoFundMe's year says about giving, and about need",
+      "dek": "The company's annual report shows people helping strangers at scale, and asking for help with rent and groceries more than before.",
+      "source": "Good Good Good, citing GoFundMe",
+      "published": "2027-01-01",
+      "body": [
+        "GoFundMe has published its annual \"Year in Help\" report. The company says fundraisers on its platform were shared more than 83 million times in 2026 and drew nearly 84 million donations, and that the year was the first time 2.7 million users had created a fundraiser. This is the company's own data, reported by Good Good Good, so it is best read as a picture of what people ask for rather than an independent count.",
+        "## What people asked for",
+        "The fastest-growing category was what the report calls monthly bills. More than one in three of those fundraisers mentioned rent or housing, and nearly one in four mentioned food or groceries. Margaret Richardson, the company's chief communications and corporate affairs officer, said: \"Affordability is showing up in what people ask for help with around the world.\"",
+        "Medical fundraisers received 29 donations a minute. More than 400,000 donors helped someone reach a clinical trial, and about 20 fundraisers a day launched for rare and ultra-rare diseases, which together received over 500,000 donations. A category called travel and wishes also grew quickly.",
+        "## Three of the stories",
+        "The report picks out a few individual campaigns. In one, a neighbour turned into a close friend and carer for a woman named Carole, who has Parkinson's, and strangers paid for a stairlift so that she could move safely around her building. In another, the family of Laila Edwards, a member of the US women's hockey team, raised more than $62,000 to travel to the Milan Cortina Winter Olympics, where her parents watched the team win gold. A fourth grader, Declan Levy, rode 300 miles in a month on his bicycle for the American Cancer Society, in honour of his grandmother.",
+        "## Why it is good news, with a caveat",
+        "The good news is plain: a very large number of people gave to strangers, many of them in response to a friend or neighbour asking. The caveat is in the same numbers. That rent and groceries make up so much of the fastest-growing category says something uneasy about how many households are short, and crowdfunding is a patchy substitute for public help, since it favours people with wide networks and a story that travels.",
+        "The report follows GoFundMe's announcement earlier that the site has passed $50 billion raised for individuals and nonprofits. It is a measure of generosity and of need in the same breath, which is why it makes a fitting thing to read on the first morning of the year."
+      ]
+    }
+  ],
+  "parola": {
+    "word": "ripercorrere",
+    "pronunciation": "ree-per-KOR-re-re",
+    "part": "verb, transitive",
+    "meaning": "to retrace; to go back over a route, a period or a memory",
+    "example_it": "Prima di Capodanno ama ripercorrere con la mente gli eventi dell'anno.",
+    "example_en": "Before New Year she likes to go back over the year's events in her mind.",
+    "note": "Built from ri- (again) and percorrere (to travel along). It works for real journeys and for memories and arguments alike."
+  }
+}
